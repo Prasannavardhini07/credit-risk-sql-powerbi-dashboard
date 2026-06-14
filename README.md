@@ -66,4 +66,4 @@ cohort/vintage analysis), data modelling, credit-risk metrics (default rate,
 arrears, exposure, expected-loss proxy), reproducible data pipelines in Python.
 
 ---
-*Built by Prasannavardhini Premkumar — Senior Data Analyst (Credit Risk, BI & Product Analytics).*
+*Built by Prasannavardhini Premkumar — Data Analyst (Credit Risk, BI & Product Analytics).*
