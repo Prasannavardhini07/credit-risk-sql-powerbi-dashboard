@@ -1,0 +1,2501 @@
+customer_id,age,employment_status,annual_income_gbp,home_ownership,region,customer_since
+C00001,61,Full-time,39700,Owner,Wales,2018-02-24
+C00002,68,Unemployed,9000,Owner,East of England,2019-06-15
+C00003,53,Part-time,22000,Renting,East of England,2021-09-15
+C00004,49,Part-time,40700,Mortgage,East of England,2018-09-29
+C00005,69,Full-time,61000,Renting,North West,2025-03-08
+C00006,55,Full-time,20200,Living with family,Scotland,2021-01-21
+C00007,33,Self-employed,19700,Mortgage,East of England,2017-11-23
+C00008,27,Full-time,25000,Owner,East of England,2020-12-26
+C00009,63,Full-time,34300,Renting,North West,2018-11-01
+C00010,45,Full-time,22500,Renting,East of England,2017-08-18
+C00011,23,Self-employed,28600,Living with family,Northern Ireland,2023-05-13
+C00012,41,Full-time,30800,Renting,West Midlands,2018-08-09
+C00013,29,Full-time,33100,Renting,Yorkshire and the Humber,2023-07-19
+C00014,44,Full-time,13800,Renting,Scotland,2021-09-26
+C00015,25,Full-time,35600,Mortgage,London,2023-03-17
+C00016,64,Self-employed,42000,Mortgage,East Midlands,2024-03-10
+C00017,28,Full-time,57100,Living with family,North East,2019-01-02
+C00018,27,Retired,12100,Renting,East Midlands,2018-09-19
+C00019,69,Full-time,69400,Mortgage,East Midlands,2018-04-04
+C00020,72,Full-time,30600,Renting,South West,2018-05-31
+C00021,63,Full-time,32700,Renting,East of England,2021-09-30
+C00022,55,Self-employed,51700,Mortgage,Wales,2024-07-14
+C00023,44,Full-time,31500,Mortgage,London,2020-10-16
+C00024,58,Part-time,19900,Renting,East of England,2017-08-30
+C00025,25,Unemployed,9000,Mortgage,Northern Ireland,2018-06-26
+C00026,57,Part-time,12800,Mortgage,South East,2018-01-22
+C00027,63,Full-time,27800,Renting,Wales,2024-07-21
+C00028,62,Full-time,27700,Renting,East of England,2019-10-16
+C00029,33,Full-time,22100,Mortgage,North West,2017-11-05
+C00030,72,Retired,19400,Living with family,South East,2017-03-02
+C00031,69,Retired,11300,Mortgage,London,2021-07-01
+C00032,31,Full-time,46400,Mortgage,North East,2025-03-12
+C00033,63,Self-employed,21200,Living with family,Northern Ireland,2023-07-01
+C00034,55,Full-time,26600,Mortgage,South West,2022-12-16
+C00035,24,Student,9000,Renting,East of England,2024-07-28
+C00036,46,Full-time,46200,Renting,South East,2023-12-12
+C00037,47,Part-time,20000,Mortgage,Northern Ireland,2024-07-06
+C00038,41,Full-time,24300,Mortgage,South East,2020-07-19
+C00039,21,Full-time,20400,Mortgage,South East,2020-11-30
+C00040,36,Full-time,46500,Living with family,North East,2024-05-02
+C00041,21,Part-time,34500,Owner,West Midlands,2018-07-05
+C00042,28,Retired,23200,Mortgage,Northern Ireland,2019-05-13
+C00043,42,Full-time,35700,Mortgage,South East,2017-07-28
+C00044,61,Full-time,55200,Mortgage,North West,2025-04-25
+C00045,56,Self-employed,32700,Living with family,South West,2024-10-01
+C00046,55,Full-time,24700,Mortgage,West Midlands,2017-06-21
+C00047,44,Unemployed,11400,Mortgage,East Midlands,2018-02-26
+C00048,70,Part-time,14600,Renting,Yorkshire and the Humber,2018-12-27
+C00049,22,Full-time,25200,Renting,West Midlands,2019-10-14
+C00050,31,Self-employed,44300,Renting,East Midlands,2022-03-01
+C00051,40,Retired,26900,Renting,East Midlands,2021-06-21
+C00052,38,Retired,30700,Renting,Wales,2021-06-26
+C00053,55,Full-time,20000,Living with family,South East,2017-06-06
+C00054,59,Full-time,40100,Renting,South East,2022-09-26
+C00055,45,Unemployed,9000,Renting,Northern Ireland,2024-09-14
+C00056,68,Self-employed,20500,Living with family,Scotland,2020-09-14
+C00057,41,Part-time,18900,Mortgage,West Midlands,2024-10-26
+C00058,56,Full-time,11100,Renting,Scotland,2018-12-14
+C00059,57,Full-time,23200,Renting,East Midlands,2024-05-05
+C00060,50,Full-time,40900,Renting,South West,2025-04-03
+C00061,63,Full-time,32000,Mortgage,East of England,2025-06-04
+C00062,64,Full-time,40900,Owner,Scotland,2022-05-01
+C00063,70,Full-time,25900,Mortgage,Yorkshire and the Humber,2024-10-23
+C00064,52,Full-time,13000,Living with family,Yorkshire and the Humber,2018-03-13
+C00065,35,Full-time,64500,Owner,South East,2019-10-18
+C00066,50,Full-time,29200,Renting,North West,2020-07-23
+C00067,60,Retired,31500,Living with family,South West,2022-01-01
+C00068,68,Retired,15900,Renting,North East,2020-02-10
+C00069,52,Part-time,15400,Mortgage,East Midlands,2020-01-18
+C00070,41,Unemployed,9000,Mortgage,Yorkshire and the Humber,2021-08-27
+C00071,42,Full-time,28600,Mortgage,Northern Ireland,2023-07-21
+C00072,22,Retired,25900,Owner,West Midlands,2020-12-11
+C00073,69,Full-time,34600,Renting,North West,2019-06-23
+C00074,35,Full-time,30400,Renting,Northern Ireland,2021-07-15
+C00075,31,Retired,24700,Renting,London,2024-06-08
+C00076,26,Part-time,11000,Owner,East Midlands,2021-04-02
+C00077,34,Full-time,10900,Mortgage,West Midlands,2021-09-23
+C00078,26,Full-time,38000,Living with family,Wales,2019-07-08
+C00079,25,Self-employed,49900,Living with family,London,2019-03-28
+C00080,60,Full-time,12900,Renting,North West,2019-06-12
+C00081,65,Full-time,24000,Living with family,South East,2025-01-21
+C00082,70,Retired,10900,Renting,Yorkshire and the Humber,2021-03-18
+C00083,66,Full-time,47200,Mortgage,West Midlands,2024-10-26
+C00084,64,Part-time,26000,Mortgage,South East,2021-02-26
+C00085,53,Part-time,9700,Mortgage,East Midlands,2021-11-11
+C00086,61,Unemployed,9000,Owner,Wales,2022-11-08
+C00087,38,Part-time,15900,Renting,East of England,2020-08-13
+C00088,26,Full-time,26600,Renting,Yorkshire and the Humber,2024-06-29
+C00089,42,Full-time,43200,Mortgage,East Midlands,2019-11-25
+C00090,38,Retired,23100,Owner,South East,2019-02-22
+C00091,36,Self-employed,29900,Renting,Northern Ireland,2024-03-30
+C00092,52,Full-time,18300,Mortgage,West Midlands,2019-09-24
+C00093,63,Part-time,17800,Mortgage,North East,2025-05-14
+C00094,42,Full-time,29400,Mortgage,East of England,2025-02-02
+C00095,41,Full-time,34800,Mortgage,Northern Ireland,2019-06-06
+C00096,51,Full-time,41400,Renting,East of England,2018-02-16
+C00097,39,Full-time,32100,Living with family,West Midlands,2023-03-17
+C00098,65,Unemployed,11900,Owner,Scotland,2017-02-20
+C00099,39,Full-time,29300,Owner,South East,2022-05-11
+C00100,25,Full-time,12800,Owner,Scotland,2018-09-04
+C00101,40,Full-time,20000,Mortgage,Scotland,2023-09-08
+C00102,35,Self-employed,11300,Mortgage,Yorkshire and the Humber,2023-08-08
+C00103,40,Part-time,21200,Owner,South West,2019-09-10
+C00104,56,Full-time,34300,Mortgage,West Midlands,2024-12-05
+C00105,65,Retired,12100,Mortgage,Scotland,2024-01-05
+C00106,63,Self-employed,23800,Mortgage,West Midlands,2018-09-03
+C00107,30,Full-time,21400,Renting,West Midlands,2023-05-21
+C00108,49,Full-time,50400,Living with family,North East,2022-08-12
+C00109,52,Full-time,61500,Renting,West Midlands,2023-10-09
+C00110,22,Full-time,100800,Living with family,West Midlands,2024-07-16
+C00111,57,Full-time,45000,Renting,South West,2020-02-14
+C00112,58,Full-time,29800,Mortgage,South West,2018-03-05
+C00113,42,Full-time,30700,Mortgage,London,2023-03-04
+C00114,50,Full-time,25000,Renting,London,2022-10-09
+C00115,63,Retired,18000,Mortgage,North West,2023-12-26
+C00116,61,Full-time,19300,Owner,North West,2020-03-25
+C00117,65,Full-time,68700,Mortgage,North East,2017-02-26
+C00118,47,Full-time,30000,Renting,Northern Ireland,2022-08-04
+C00119,39,Full-time,10800,Living with family,North West,2019-09-26
+C00120,56,Full-time,17100,Renting,South East,2018-07-14
+C00121,38,Self-employed,46900,Renting,London,2019-12-31
+C00122,39,Self-employed,57600,Renting,North West,2018-09-01
+C00123,55,Full-time,18000,Mortgage,East of England,2020-08-11
+C00124,65,Full-time,16600,Mortgage,Northern Ireland,2020-07-27
+C00125,51,Self-employed,45900,Renting,South West,2024-04-24
+C00126,52,Student,9000,Renting,North East,2018-02-13
+C00127,50,Full-time,41700,Renting,Wales,2021-06-17
+C00128,26,Retired,16200,Renting,North East,2022-06-22
+C00129,23,Part-time,9700,Mortgage,Northern Ireland,2019-07-21
+C00130,26,Full-time,13300,Renting,South West,2021-12-23
+C00131,65,Full-time,18100,Owner,East Midlands,2021-01-08
+C00132,48,Full-time,32800,Renting,South West,2018-11-28
+C00133,26,Part-time,14000,Mortgage,South West,2023-07-17
+C00134,35,Full-time,24000,Owner,West Midlands,2022-03-21
+C00135,64,Full-time,29600,Living with family,South East,2022-06-03
+C00136,36,Full-time,26600,Renting,Wales,2017-03-31
+C00137,46,Full-time,36500,Renting,Scotland,2017-07-20
+C00138,68,Full-time,48000,Renting,East Midlands,2023-10-23
+C00139,35,Part-time,24800,Renting,Wales,2024-05-24
+C00140,29,Part-time,44900,Mortgage,London,2021-12-11
+C00141,58,Full-time,24700,Mortgage,East Midlands,2023-01-19
+C00142,54,Full-time,25100,Living with family,West Midlands,2022-05-28
+C00143,68,Retired,28900,Owner,East of England,2025-06-17
+C00144,64,Self-employed,44900,Renting,West Midlands,2017-02-27
+C00145,55,Full-time,20700,Mortgage,Wales,2021-04-10
+C00146,44,Full-time,61000,Living with family,Wales,2019-06-26
+C00147,25,Part-time,17000,Renting,South West,2018-04-23
+C00148,23,Unemployed,9000,Owner,South West,2023-01-11
+C00149,45,Full-time,51700,Living with family,Scotland,2021-09-13
+C00150,68,Self-employed,73400,Renting,Yorkshire and the Humber,2023-11-27
+C00151,38,Full-time,25900,Living with family,South East,2021-01-25
+C00152,64,Full-time,74200,Owner,East of England,2020-02-05
+C00153,28,Unemployed,10200,Mortgage,Scotland,2024-03-04
+C00154,22,Full-time,41000,Renting,East of England,2023-03-21
+C00155,58,Full-time,47400,Owner,London,2023-09-08
+C00156,38,Retired,13600,Mortgage,South East,2018-12-16
+C00157,63,Retired,11900,Renting,East Midlands,2023-08-09
+C00158,22,Full-time,33600,Mortgage,North East,2021-01-22
+C00159,58,Full-time,32700,Owner,North East,2024-05-22
+C00160,40,Full-time,30200,Renting,Northern Ireland,2022-07-02
+C00161,49,Full-time,13600,Owner,Scotland,2020-02-01
+C00162,61,Part-time,24200,Renting,North West,2020-04-22
+C00163,53,Part-time,40600,Renting,East of England,2025-01-31
+C00164,48,Full-time,22600,Mortgage,Northern Ireland,2021-08-31
+C00165,27,Full-time,25500,Living with family,North West,2024-09-14
+C00166,25,Full-time,17600,Renting,South West,2021-03-07
+C00167,56,Full-time,69300,Renting,East Midlands,2021-08-10
+C00168,63,Unemployed,9000,Owner,Scotland,2020-03-24
+C00169,40,Full-time,33500,Renting,South East,2019-07-08
+C00170,43,Retired,12100,Renting,North East,2021-10-24
+C00171,70,Retired,23800,Owner,Northern Ireland,2024-05-18
+C00172,38,Full-time,14800,Living with family,London,2020-12-08
+C00173,32,Retired,20300,Owner,London,2024-02-07
+C00174,26,Self-employed,21200,Mortgage,West Midlands,2021-02-24
+C00175,67,Full-time,72100,Living with family,South West,2018-09-30
+C00176,69,Part-time,22400,Renting,Scotland,2022-06-13
+C00177,49,Full-time,19800,Mortgage,West Midlands,2018-03-31
+C00178,64,Self-employed,30100,Owner,Scotland,2021-06-07
+C00179,24,Full-time,25500,Owner,West Midlands,2019-11-13
+C00180,41,Full-time,30900,Owner,Northern Ireland,2022-12-22
+C00181,35,Full-time,35600,Renting,West Midlands,2021-09-07
+C00182,28,Full-time,58800,Renting,South East,2021-01-22
+C00183,48,Retired,11500,Renting,West Midlands,2021-06-10
+C00184,68,Full-time,26600,Mortgage,North East,2018-04-13
+C00185,53,Full-time,43100,Living with family,South West,2024-03-28
+C00186,36,Full-time,24700,Owner,South East,2024-05-08
+C00187,32,Student,11200,Renting,North West,2023-07-02
+C00188,64,Unemployed,9000,Renting,East Midlands,2024-01-14
+C00189,30,Full-time,29000,Renting,London,2023-08-20
+C00190,43,Full-time,23700,Owner,South East,2020-03-21
+C00191,62,Retired,37900,Mortgage,Scotland,2022-03-11
+C00192,56,Student,19400,Mortgage,North West,2023-10-15
+C00193,53,Full-time,49600,Renting,Wales,2022-08-29
+C00194,32,Full-time,32500,Mortgage,Yorkshire and the Humber,2020-03-04
+C00195,47,Self-employed,35900,Renting,South East,2020-10-02
+C00196,42,Full-time,37600,Renting,Scotland,2024-05-13
+C00197,30,Full-time,33400,Mortgage,Northern Ireland,2024-05-11
+C00198,63,Full-time,101200,Mortgage,Wales,2021-03-23
+C00199,71,Full-time,11800,Living with family,North East,2024-09-08
+C00200,26,Part-time,17000,Mortgage,East of England,2019-01-09
+C00201,42,Unemployed,9000,Owner,West Midlands,2017-11-13
+C00202,71,Full-time,18100,Owner,South West,2021-03-24
+C00203,31,Full-time,46100,Living with family,North West,2025-02-01
+C00204,23,Full-time,37100,Mortgage,Northern Ireland,2020-03-13
+C00205,71,Full-time,32200,Renting,East of England,2022-04-06
+C00206,44,Self-employed,34200,Renting,North East,2021-04-14
+C00207,54,Full-time,22400,Renting,London,2019-10-22
+C00208,62,Full-time,43400,Owner,South West,2017-12-10
+C00209,38,Full-time,33000,Owner,North West,2019-06-29
+C00210,43,Unemployed,9000,Mortgage,South East,2021-05-01
+C00211,44,Full-time,26500,Renting,South West,2020-10-05
+C00212,29,Full-time,57100,Renting,North West,2024-11-29
+C00213,49,Part-time,14400,Living with family,North East,2023-10-30
+C00214,48,Full-time,24500,Owner,Wales,2021-09-16
+C00215,71,Part-time,18600,Renting,East of England,2023-06-14
+C00216,66,Full-time,26900,Mortgage,South West,2021-09-03
+C00217,63,Part-time,19100,Living with family,North East,2023-02-07
+C00218,71,Student,10000,Mortgage,Yorkshire and the Humber,2024-02-17
+C00219,44,Full-time,19800,Renting,Northern Ireland,2023-07-12
+C00220,69,Full-time,14300,Renting,Wales,2018-12-19
+C00221,50,Student,9100,Owner,North West,2025-01-11
+C00222,23,Full-time,92400,Renting,London,2019-11-04
+C00223,69,Part-time,9000,Owner,East Midlands,2024-05-09
+C00224,38,Full-time,12300,Renting,East Midlands,2021-05-03
+C00225,32,Full-time,30200,Mortgage,Northern Ireland,2017-12-05
+C00226,48,Full-time,48400,Renting,South East,2020-08-08
+C00227,26,Full-time,23300,Renting,Northern Ireland,2018-11-14
+C00228,49,Full-time,36600,Renting,South West,2024-08-14
+C00229,22,Full-time,45300,Owner,East of England,2017-10-03
+C00230,70,Part-time,17500,Mortgage,Scotland,2017-11-11
+C00231,29,Full-time,24800,Mortgage,London,2018-04-10
+C00232,68,Full-time,36300,Owner,Northern Ireland,2019-12-03
+C00233,49,Full-time,41100,Living with family,South East,2019-03-31
+C00234,29,Retired,12900,Mortgage,Wales,2017-12-26
+C00235,41,Part-time,26600,Mortgage,South West,2020-05-13
+C00236,66,Self-employed,37400,Mortgage,South East,2019-07-08
+C00237,33,Self-employed,20700,Mortgage,East Midlands,2023-06-03
+C00238,50,Self-employed,34400,Owner,Yorkshire and the Humber,2020-06-20
+C00239,66,Self-employed,33800,Renting,South West,2017-10-30
+C00240,41,Part-time,16500,Mortgage,Wales,2023-03-09
+C00241,58,Full-time,58500,Living with family,South East,2017-08-15
+C00242,54,Full-time,21200,Renting,North East,2020-11-18
+C00243,39,Retired,11000,Renting,Wales,2018-05-28
+C00244,40,Part-time,9000,Renting,South West,2023-07-07
+C00245,31,Part-time,28600,Renting,London,2023-04-28
+C00246,22,Full-time,24600,Renting,Wales,2023-12-07
+C00247,22,Full-time,35600,Living with family,East of England,2022-06-02
+C00248,72,Self-employed,27100,Renting,North West,2018-10-10
+C00249,47,Full-time,17300,Mortgage,East Midlands,2025-01-21
+C00250,67,Student,9000,Renting,North East,2022-10-11
+C00251,27,Full-time,29900,Mortgage,London,2018-02-01
+C00252,39,Unemployed,12600,Living with family,East Midlands,2018-10-17
+C00253,57,Self-employed,23300,Living with family,North West,2022-03-28
+C00254,40,Full-time,18400,Mortgage,East of England,2019-09-14
+C00255,58,Full-time,15600,Living with family,Wales,2024-05-03
+C00256,51,Full-time,21100,Mortgage,East Midlands,2021-07-10
+C00257,23,Full-time,33200,Renting,Yorkshire and the Humber,2017-10-29
+C00258,53,Full-time,38600,Renting,South East,2023-11-08
+C00259,29,Student,9000,Mortgage,South West,2021-02-06
+C00260,33,Part-time,17200,Owner,East Midlands,2025-01-01
+C00261,72,Full-time,28500,Mortgage,Scotland,2020-09-05
+C00262,41,Full-time,24500,Renting,North West,2022-12-21
+C00263,66,Part-time,18200,Mortgage,Yorkshire and the Humber,2018-03-25
+C00264,58,Full-time,39700,Mortgage,Scotland,2024-05-09
+C00265,57,Full-time,15900,Renting,Scotland,2025-02-01
+C00266,70,Retired,9000,Owner,South East,2024-11-09
+C00267,33,Full-time,26200,Renting,North East,2021-08-08
+C00268,70,Part-time,16100,Renting,South West,2024-11-30
+C00269,54,Full-time,20800,Renting,South West,2020-07-09
+C00270,50,Unemployed,9000,Renting,Wales,2025-01-31
+C00271,62,Self-employed,21800,Living with family,North East,2020-02-17
+C00272,40,Full-time,52100,Mortgage,Northern Ireland,2019-04-30
+C00273,66,Full-time,29900,Living with family,West Midlands,2025-02-03
+C00274,39,Full-time,38600,Living with family,South West,2020-11-14
+C00275,39,Full-time,39500,Renting,North East,2020-01-16
+C00276,65,Full-time,46400,Mortgage,Yorkshire and the Humber,2018-02-15
+C00277,42,Self-employed,54200,Living with family,North West,2022-05-03
+C00278,62,Full-time,52500,Renting,Wales,2018-01-02
+C00279,57,Full-time,106200,Owner,Yorkshire and the Humber,2018-12-19
+C00280,32,Unemployed,10200,Renting,London,2020-03-31
+C00281,21,Full-time,94000,Mortgage,Wales,2022-02-05
+C00282,55,Full-time,31100,Renting,South West,2020-09-16
+C00283,67,Full-time,24600,Renting,Scotland,2020-04-23
+C00284,64,Self-employed,31400,Renting,South West,2019-01-27
+C00285,51,Full-time,23800,Mortgage,West Midlands,2025-06-15
+C00286,42,Full-time,45600,Owner,North West,2018-04-30
+C00287,40,Full-time,46600,Living with family,Scotland,2021-02-14
+C00288,35,Full-time,22200,Renting,East Midlands,2023-10-18
+C00289,47,Self-employed,58300,Renting,North East,2017-12-02
+C00290,49,Full-time,9000,Owner,North East,2023-02-22
+C00291,33,Part-time,12400,Renting,Wales,2018-04-22
+C00292,34,Self-employed,28500,Mortgage,North West,2017-08-16
+C00293,29,Full-time,29900,Mortgage,Northern Ireland,2020-06-16
+C00294,22,Full-time,81000,Renting,Yorkshire and the Humber,2017-07-05
+C00295,43,Self-employed,32100,Living with family,London,2022-04-18
+C00296,39,Full-time,75200,Living with family,Yorkshire and the Humber,2024-03-30
+C00297,44,Student,9000,Living with family,South East,2021-03-19
+C00298,64,Student,13000,Renting,South West,2018-05-01
+C00299,55,Full-time,89500,Living with family,Wales,2022-03-12
+C00300,67,Full-time,35600,Mortgage,South West,2020-11-18
+C00301,38,Full-time,124600,Living with family,East of England,2019-09-13
+C00302,25,Full-time,36600,Renting,North West,2021-07-06
+C00303,35,Full-time,74500,Owner,East of England,2020-03-30
+C00304,67,Part-time,24200,Renting,West Midlands,2019-08-29
+C00305,30,Student,9600,Mortgage,Scotland,2023-03-31
+C00306,68,Unemployed,9200,Mortgage,Wales,2020-11-11
+C00307,63,Full-time,33000,Mortgage,Yorkshire and the Humber,2020-05-13
+C00308,32,Self-employed,27100,Mortgage,South West,2024-12-08
+C00309,72,Full-time,17300,Mortgage,South West,2022-12-11
+C00310,45,Full-time,16200,Living with family,South East,2021-02-28
+C00311,55,Self-employed,22400,Renting,London,2023-10-06
+C00312,25,Full-time,64500,Renting,East of England,2022-05-18
+C00313,42,Full-time,46300,Mortgage,South East,2025-04-26
+C00314,68,Student,9100,Renting,Yorkshire and the Humber,2019-04-18
+C00315,36,Part-time,26200,Renting,West Midlands,2021-01-11
+C00316,37,Full-time,53900,Renting,North West,2025-02-07
+C00317,69,Retired,30900,Mortgage,East of England,2023-04-24
+C00318,68,Full-time,34400,Owner,East of England,2020-09-13
+C00319,45,Part-time,12000,Living with family,West Midlands,2020-10-14
+C00320,69,Retired,18400,Renting,South West,2018-11-25
+C00321,67,Full-time,34800,Owner,London,2024-06-30
+C00322,69,Full-time,14500,Owner,London,2018-09-11
+C00323,34,Full-time,24000,Renting,North West,2023-12-01
+C00324,63,Full-time,62000,Living with family,South East,2018-03-15
+C00325,54,Full-time,18800,Renting,Yorkshire and the Humber,2019-12-31
+C00326,26,Full-time,26200,Living with family,West Midlands,2019-07-15
+C00327,64,Retired,21000,Mortgage,North East,2021-03-25
+C00328,51,Full-time,31000,Renting,South East,2023-05-07
+C00329,54,Unemployed,10900,Mortgage,Wales,2017-11-01
+C00330,38,Unemployed,9000,Living with family,London,2020-07-12
+C00331,34,Part-time,36600,Mortgage,West Midlands,2017-11-12
+C00332,31,Part-time,26200,Renting,East Midlands,2023-01-24
+C00333,45,Self-employed,43800,Living with family,South East,2017-08-08
+C00334,48,Full-time,13500,Renting,Yorkshire and the Humber,2023-09-06
+C00335,70,Full-time,50000,Mortgage,East Midlands,2019-07-24
+C00336,56,Unemployed,9000,Renting,Scotland,2017-12-18
+C00337,39,Self-employed,37100,Owner,Wales,2024-12-25
+C00338,30,Self-employed,26500,Owner,North West,2020-06-16
+C00339,44,Self-employed,27500,Mortgage,London,2018-02-28
+C00340,26,Full-time,14200,Mortgage,London,2021-04-27
+C00341,39,Full-time,67800,Renting,Scotland,2019-09-22
+C00342,54,Full-time,27900,Mortgage,South West,2022-07-13
+C00343,25,Full-time,24200,Renting,West Midlands,2021-01-19
+C00344,36,Self-employed,30700,Mortgage,West Midlands,2018-07-09
+C00345,21,Unemployed,9000,Renting,North West,2020-09-11
+C00346,42,Full-time,63400,Renting,East Midlands,2020-05-15
+C00347,59,Unemployed,9000,Living with family,West Midlands,2020-07-31
+C00348,68,Self-employed,30500,Mortgage,West Midlands,2021-03-21
+C00349,71,Full-time,15700,Renting,South West,2023-02-13
+C00350,64,Self-employed,47800,Renting,South East,2024-10-08
+C00351,71,Self-employed,36200,Mortgage,Wales,2019-11-01
+C00352,30,Self-employed,39400,Living with family,Scotland,2022-05-17
+C00353,46,Full-time,29000,Living with family,North East,2024-11-13
+C00354,59,Part-time,22500,Renting,Scotland,2017-07-01
+C00355,62,Self-employed,22700,Living with family,South East,2021-10-30
+C00356,21,Full-time,13300,Renting,Scotland,2024-09-17
+C00357,35,Full-time,21400,Renting,South West,2022-08-12
+C00358,43,Student,9100,Living with family,South East,2017-12-18
+C00359,67,Full-time,23700,Mortgage,East Midlands,2022-06-02
+C00360,51,Full-time,42400,Owner,Northern Ireland,2017-07-03
+C00361,28,Full-time,27100,Renting,East of England,2025-04-22
+C00362,54,Full-time,17100,Living with family,Yorkshire and the Humber,2019-08-08
+C00363,61,Full-time,37500,Owner,East of England,2023-11-21
+C00364,49,Part-time,13900,Mortgage,Northern Ireland,2025-06-09
+C00365,72,Self-employed,41800,Renting,East Midlands,2021-02-07
+C00366,33,Full-time,32900,Renting,Yorkshire and the Humber,2023-11-09
+C00367,58,Full-time,25100,Owner,Northern Ireland,2024-07-22
+C00368,72,Full-time,34100,Owner,East of England,2018-04-28
+C00369,40,Full-time,27700,Mortgage,South West,2023-09-09
+C00370,57,Full-time,15900,Renting,South West,2024-03-27
+C00371,56,Full-time,25400,Renting,London,2023-12-13
+C00372,43,Student,9200,Mortgage,North East,2023-04-20
+C00373,62,Full-time,39600,Renting,South West,2022-06-25
+C00374,26,Part-time,24900,Owner,North East,2019-07-10
+C00375,39,Full-time,27300,Renting,North East,2023-03-02
+C00376,28,Part-time,12600,Living with family,London,2023-01-30
+C00377,69,Self-employed,40900,Living with family,West Midlands,2022-01-17
+C00378,43,Retired,9000,Renting,Scotland,2024-12-21
+C00379,61,Full-time,47000,Renting,Scotland,2017-09-01
+C00380,43,Full-time,33900,Living with family,West Midlands,2020-04-13
+C00381,57,Full-time,36100,Living with family,London,2021-08-13
+C00382,38,Retired,9500,Renting,Yorkshire and the Humber,2024-08-01
+C00383,52,Full-time,40800,Mortgage,Wales,2017-11-06
+C00384,71,Retired,9700,Mortgage,North West,2021-02-20
+C00385,52,Full-time,60400,Mortgage,Northern Ireland,2024-06-13
+C00386,43,Retired,27200,Living with family,North West,2019-05-18
+C00387,38,Full-time,21400,Owner,East Midlands,2022-06-11
+C00388,64,Self-employed,9200,Renting,Wales,2018-01-18
+C00389,44,Full-time,11100,Owner,Wales,2021-06-12
+C00390,40,Self-employed,43800,Owner,London,2018-01-25
+C00391,34,Full-time,21500,Renting,London,2017-02-08
+C00392,65,Full-time,41300,Mortgage,Northern Ireland,2018-01-01
+C00393,72,Full-time,9200,Owner,South West,2025-06-12
+C00394,62,Student,9000,Owner,South West,2024-04-16
+C00395,49,Full-time,12900,Living with family,Wales,2023-11-29
+C00396,49,Retired,29900,Mortgage,East Midlands,2021-10-25
+C00397,71,Full-time,25700,Renting,Northern Ireland,2023-09-24
+C00398,59,Full-time,17400,Mortgage,West Midlands,2021-05-24
+C00399,62,Full-time,30900,Mortgage,South East,2023-08-30
+C00400,54,Retired,10300,Mortgage,Scotland,2021-05-04
+C00401,47,Full-time,56200,Living with family,London,2017-10-26
+C00402,58,Full-time,31400,Mortgage,Yorkshire and the Humber,2021-08-29
+C00403,65,Full-time,39200,Owner,West Midlands,2017-12-09
+C00404,26,Full-time,32500,Renting,Wales,2024-04-15
+C00405,62,Full-time,54700,Renting,East of England,2017-08-26
+C00406,26,Unemployed,9000,Owner,Northern Ireland,2024-06-21
+C00407,63,Self-employed,37300,Living with family,North East,2022-11-13
+C00408,71,Retired,13800,Renting,Northern Ireland,2020-01-06
+C00409,28,Self-employed,25700,Renting,Wales,2023-06-20
+C00410,25,Full-time,31300,Renting,East Midlands,2018-11-15
+C00411,31,Full-time,15100,Renting,Northern Ireland,2019-07-25
+C00412,53,Full-time,17900,Living with family,London,2019-01-04
+C00413,56,Self-employed,50100,Mortgage,Yorkshire and the Humber,2019-10-14
+C00414,67,Full-time,55800,Owner,London,2024-07-20
+C00415,32,Full-time,31400,Mortgage,West Midlands,2022-03-21
+C00416,70,Retired,13800,Owner,West Midlands,2019-04-02
+C00417,57,Self-employed,39600,Mortgage,East of England,2022-07-14
+C00418,67,Unemployed,10100,Owner,London,2021-08-07
+C00419,35,Full-time,43700,Owner,London,2020-10-04
+C00420,69,Part-time,49900,Owner,East of England,2022-12-11
+C00421,47,Full-time,37100,Living with family,Yorkshire and the Humber,2022-10-30
+C00422,65,Unemployed,9000,Renting,South West,2022-09-02
+C00423,61,Retired,9000,Mortgage,East of England,2018-06-20
+C00424,39,Full-time,15100,Renting,East Midlands,2025-04-01
+C00425,41,Full-time,29300,Owner,East of England,2021-01-07
+C00426,49,Full-time,25200,Owner,West Midlands,2024-09-11
+C00427,66,Self-employed,26800,Mortgage,Yorkshire and the Humber,2020-12-28
+C00428,53,Full-time,13100,Owner,North West,2021-07-15
+C00429,56,Self-employed,21700,Renting,South East,2018-07-27
+C00430,21,Full-time,41000,Mortgage,East Midlands,2021-06-29
+C00431,64,Part-time,24300,Mortgage,London,2017-11-04
+C00432,25,Full-time,56000,Owner,South East,2020-09-20
+C00433,23,Unemployed,9000,Mortgage,Wales,2021-04-17
+C00434,48,Full-time,23600,Mortgage,London,2018-09-01
+C00435,60,Part-time,14100,Mortgage,North West,2023-03-06
+C00436,24,Full-time,26500,Renting,East of England,2022-11-24
+C00437,61,Student,9600,Mortgage,East Midlands,2024-12-31
+C00438,51,Full-time,27100,Mortgage,West Midlands,2021-05-10
+C00439,32,Full-time,33500,Renting,London,2020-02-25
+C00440,72,Student,10300,Living with family,South East,2018-10-16
+C00441,36,Part-time,9000,Living with family,East of England,2017-08-18
+C00442,57,Retired,26500,Renting,South West,2018-12-13
+C00443,36,Part-time,40600,Living with family,Northern Ireland,2017-04-26
+C00444,65,Full-time,32900,Living with family,North East,2022-07-10
+C00445,40,Full-time,33600,Mortgage,Scotland,2020-09-20
+C00446,33,Self-employed,26700,Renting,London,2020-08-18
+C00447,22,Full-time,37300,Owner,East Midlands,2022-11-26
+C00448,25,Full-time,54500,Owner,East Midlands,2020-05-21
+C00449,29,Student,12800,Renting,Wales,2022-06-19
+C00450,41,Full-time,18400,Owner,Northern Ireland,2020-06-10
+C00451,65,Full-time,44700,Renting,London,2023-05-14
+C00452,32,Part-time,11300,Living with family,East Midlands,2018-07-31
+C00453,68,Full-time,26100,Renting,Northern Ireland,2017-12-30
+C00454,63,Part-time,31900,Mortgage,Northern Ireland,2019-10-20
+C00455,25,Full-time,68500,Owner,Northern Ireland,2021-11-30
+C00456,47,Student,16700,Mortgage,Yorkshire and the Humber,2023-02-15
+C00457,27,Retired,31500,Renting,South West,2019-07-13
+C00458,49,Full-time,45300,Mortgage,South East,2018-03-05
+C00459,42,Full-time,21700,Renting,East Midlands,2018-01-17
+C00460,59,Student,9000,Renting,South West,2021-11-14
+C00461,24,Full-time,23400,Renting,Northern Ireland,2025-02-05
+C00462,55,Full-time,24800,Owner,North East,2023-05-31
+C00463,52,Full-time,25700,Mortgage,Wales,2024-06-04
+C00464,59,Full-time,20900,Renting,North West,2017-12-02
+C00465,28,Full-time,26600,Renting,Wales,2018-01-09
+C00466,55,Full-time,26400,Mortgage,West Midlands,2017-07-02
+C00467,49,Full-time,23200,Owner,Northern Ireland,2025-06-09
+C00468,63,Full-time,61000,Mortgage,Scotland,2025-06-26
+C00469,35,Part-time,16200,Renting,Scotland,2022-04-29
+C00470,36,Full-time,43200,Living with family,Wales,2023-05-30
+C00471,60,Full-time,58200,Living with family,East of England,2018-11-16
+C00472,72,Full-time,37000,Renting,Scotland,2018-08-29
+C00473,37,Full-time,77000,Owner,Yorkshire and the Humber,2023-03-29
+C00474,56,Full-time,22500,Renting,Scotland,2024-11-08
+C00475,58,Full-time,27900,Owner,Scotland,2023-08-06
+C00476,69,Student,25500,Renting,Yorkshire and the Humber,2020-11-09
+C00477,37,Full-time,30100,Owner,Yorkshire and the Humber,2020-02-03
+C00478,30,Part-time,23500,Mortgage,Northern Ireland,2020-09-19
+C00479,36,Full-time,30200,Mortgage,West Midlands,2020-10-15
+C00480,40,Full-time,30300,Owner,South West,2019-07-23
+C00481,40,Student,9000,Mortgage,Scotland,2021-09-04
+C00482,62,Full-time,18400,Mortgage,North East,2022-06-08
+C00483,44,Retired,18900,Mortgage,Yorkshire and the Humber,2022-09-07
+C00484,29,Self-employed,32400,Owner,London,2019-04-03
+C00485,36,Full-time,18000,Mortgage,North West,2021-02-17
+C00486,53,Full-time,21000,Mortgage,Scotland,2022-04-28
+C00487,56,Full-time,57500,Mortgage,London,2021-05-03
+C00488,31,Retired,24500,Mortgage,Wales,2019-07-12
+C00489,34,Full-time,28900,Renting,London,2024-08-26
+C00490,51,Unemployed,10300,Owner,Scotland,2019-10-31
+C00491,72,Unemployed,13600,Mortgage,East Midlands,2021-03-23
+C00492,50,Full-time,28600,Renting,Scotland,2021-06-15
+C00493,27,Full-time,56300,Renting,West Midlands,2020-03-03
+C00494,64,Full-time,67900,Mortgage,Wales,2024-12-22
+C00495,40,Full-time,31500,Owner,Yorkshire and the Humber,2023-09-24
+C00496,63,Full-time,30900,Living with family,Yorkshire and the Humber,2021-07-16
+C00497,68,Full-time,45100,Mortgage,Northern Ireland,2025-02-23
+C00498,35,Self-employed,38000,Living with family,North East,2021-01-08
+C00499,40,Retired,14200,Owner,Northern Ireland,2019-11-26
+C00500,72,Part-time,45400,Mortgage,Northern Ireland,2019-07-04
+C00501,40,Full-time,49900,Renting,South East,2022-03-15
+C00502,51,Full-time,39700,Renting,East of England,2022-04-19
+C00503,53,Full-time,41700,Mortgage,South West,2018-09-10
+C00504,33,Full-time,43600,Owner,Wales,2020-09-24
+C00505,32,Full-time,16600,Mortgage,Scotland,2018-11-22
+C00506,69,Full-time,84200,Owner,Wales,2021-11-12
+C00507,48,Full-time,55500,Owner,Northern Ireland,2019-03-28
+C00508,44,Student,9500,Owner,East of England,2025-03-24
+C00509,35,Self-employed,27000,Mortgage,West Midlands,2023-08-09
+C00510,31,Full-time,28900,Renting,Wales,2021-11-12
+C00511,29,Full-time,50300,Mortgage,London,2021-07-11
+C00512,35,Full-time,14700,Owner,Wales,2024-12-22
+C00513,71,Full-time,45800,Renting,Scotland,2017-07-19
+C00514,24,Part-time,21000,Renting,North West,2021-09-04
+C00515,45,Full-time,16300,Mortgage,Wales,2024-09-09
+C00516,21,Full-time,44900,Mortgage,Northern Ireland,2023-10-17
+C00517,29,Full-time,58200,Renting,South East,2020-03-03
+C00518,71,Full-time,23200,Mortgage,East of England,2022-11-13
+C00519,43,Self-employed,26300,Mortgage,Northern Ireland,2019-05-01
+C00520,51,Full-time,36100,Owner,South East,2022-09-27
+C00521,67,Self-employed,74600,Mortgage,West Midlands,2020-04-27
+C00522,50,Full-time,47400,Renting,Northern Ireland,2021-10-11
+C00523,28,Full-time,69500,Owner,North West,2021-01-04
+C00524,60,Full-time,41300,Mortgage,Yorkshire and the Humber,2018-04-12
+C00525,46,Student,9000,Renting,Wales,2021-09-24
+C00526,72,Full-time,30100,Mortgage,Yorkshire and the Humber,2023-11-09
+C00527,70,Full-time,18700,Owner,Wales,2019-12-08
+C00528,41,Full-time,56400,Renting,Scotland,2025-02-12
+C00529,35,Student,11300,Renting,Scotland,2024-11-09
+C00530,27,Full-time,43500,Renting,Yorkshire and the Humber,2024-03-12
+C00531,30,Retired,9800,Mortgage,London,2020-02-14
+C00532,53,Full-time,37300,Mortgage,North West,2022-02-24
+C00533,72,Part-time,9900,Mortgage,Northern Ireland,2022-07-31
+C00534,62,Full-time,28700,Renting,Scotland,2018-01-08
+C00535,60,Part-time,37000,Renting,East Midlands,2022-02-12
+C00536,44,Retired,10600,Renting,Wales,2025-01-14
+C00537,44,Self-employed,22400,Renting,North East,2020-04-10
+C00538,54,Full-time,30000,Renting,South East,2021-08-04
+C00539,37,Part-time,16000,Renting,East Midlands,2025-01-14
+C00540,27,Self-employed,36100,Living with family,Wales,2022-02-17
+C00541,58,Student,9000,Renting,North East,2017-07-18
+C00542,48,Retired,18100,Living with family,Northern Ireland,2018-12-27
+C00543,58,Full-time,40700,Renting,East Midlands,2023-10-19
+C00544,53,Retired,15800,Renting,West Midlands,2019-10-14
+C00545,46,Student,18100,Owner,Scotland,2021-08-18
+C00546,65,Retired,19800,Renting,Northern Ireland,2020-07-09
+C00547,68,Unemployed,9000,Renting,Wales,2020-04-05
+C00548,43,Unemployed,9000,Living with family,North East,2018-12-30
+C00549,55,Self-employed,26500,Mortgage,Scotland,2022-05-22
+C00550,57,Unemployed,12800,Living with family,West Midlands,2022-12-27
+C00551,48,Self-employed,31600,Owner,London,2024-07-08
+C00552,33,Full-time,36600,Owner,East of England,2020-04-23
+C00553,69,Full-time,25400,Renting,Northern Ireland,2024-07-29
+C00554,56,Retired,28500,Mortgage,West Midlands,2024-10-22
+C00555,65,Part-time,31800,Living with family,East Midlands,2024-09-07
+C00556,56,Full-time,39300,Renting,East of England,2021-12-20
+C00557,61,Self-employed,49400,Renting,East of England,2023-10-08
+C00558,70,Self-employed,20200,Living with family,South West,2017-11-02
+C00559,32,Self-employed,24600,Owner,London,2019-11-11
+C00560,42,Full-time,70400,Renting,Scotland,2024-01-06
+C00561,63,Full-time,51000,Owner,East Midlands,2024-12-08
+C00562,54,Full-time,31200,Renting,East Midlands,2018-01-12
+C00563,35,Retired,22500,Mortgage,Scotland,2025-06-10
+C00564,54,Full-time,37500,Renting,Wales,2018-04-15
+C00565,43,Full-time,69600,Renting,Wales,2017-06-13
+C00566,41,Full-time,40100,Mortgage,West Midlands,2025-02-13
+C00567,22,Unemployed,11500,Renting,North West,2021-12-31
+C00568,23,Full-time,36800,Owner,South West,2018-01-29
+C00569,70,Full-time,55400,Renting,South East,2021-10-04
+C00570,34,Full-time,56500,Living with family,Wales,2025-05-18
+C00571,30,Full-time,36900,Owner,West Midlands,2018-12-31
+C00572,56,Full-time,27200,Mortgage,London,2020-07-19
+C00573,45,Self-employed,33400,Renting,Northern Ireland,2025-06-24
+C00574,58,Full-time,47100,Mortgage,Wales,2020-04-02
+C00575,40,Part-time,11100,Owner,North East,2018-10-03
+C00576,35,Full-time,20500,Renting,South West,2024-02-11
+C00577,40,Self-employed,41100,Living with family,North East,2023-03-18
+C00578,30,Full-time,53200,Mortgage,Northern Ireland,2025-05-24
+C00579,67,Full-time,25600,Mortgage,South West,2018-10-22
+C00580,35,Part-time,15000,Renting,London,2023-05-13
+C00581,69,Unemployed,9000,Owner,East of England,2018-02-07
+C00582,67,Part-time,32000,Renting,South East,2019-08-19
+C00583,39,Part-time,29300,Mortgage,Wales,2023-11-30
+C00584,40,Self-employed,16700,Renting,South West,2021-10-21
+C00585,21,Full-time,66700,Renting,East Midlands,2020-02-08
+C00586,29,Self-employed,24100,Mortgage,North West,2020-06-05
+C00587,56,Full-time,35000,Mortgage,North East,2018-07-28
+C00588,33,Full-time,31200,Renting,Scotland,2021-07-18
+C00589,34,Unemployed,9000,Living with family,Wales,2022-04-18
+C00590,70,Full-time,14400,Renting,South West,2020-04-06
+C00591,50,Full-time,18900,Owner,Scotland,2019-09-06
+C00592,64,Full-time,31600,Owner,Wales,2023-05-07
+C00593,30,Self-employed,30400,Mortgage,East of England,2022-06-21
+C00594,25,Full-time,16700,Mortgage,Yorkshire and the Humber,2021-01-19
+C00595,51,Unemployed,9000,Living with family,West Midlands,2024-02-09
+C00596,68,Full-time,32300,Renting,Scotland,2021-02-05
+C00597,62,Unemployed,9000,Living with family,North East,2019-07-02
+C00598,46,Full-time,53900,Mortgage,London,2023-10-11
+C00599,53,Retired,17500,Mortgage,East of England,2020-02-25
+C00600,30,Full-time,21300,Owner,Yorkshire and the Humber,2019-08-02
+C00601,72,Full-time,12400,Mortgage,South West,2023-08-17
+C00602,62,Retired,19900,Renting,Scotland,2017-06-10
+C00603,30,Full-time,24700,Living with family,Scotland,2023-09-21
+C00604,61,Full-time,51200,Mortgage,East of England,2017-12-18
+C00605,49,Part-time,17800,Mortgage,Scotland,2021-08-10
+C00606,30,Self-employed,41900,Renting,South West,2019-12-20
+C00607,67,Self-employed,69600,Owner,Yorkshire and the Humber,2021-03-30
+C00608,29,Full-time,31200,Owner,South West,2018-01-30
+C00609,51,Unemployed,14600,Renting,South East,2025-06-09
+C00610,26,Full-time,15100,Renting,Wales,2024-08-11
+C00611,48,Full-time,27900,Renting,North West,2019-07-29
+C00612,71,Self-employed,17200,Living with family,Scotland,2024-10-24
+C00613,27,Full-time,13800,Living with family,West Midlands,2017-12-10
+C00614,59,Retired,17100,Renting,Scotland,2017-01-30
+C00615,54,Full-time,38300,Mortgage,Yorkshire and the Humber,2018-09-26
+C00616,62,Part-time,12500,Renting,West Midlands,2023-11-12
+C00617,64,Full-time,18600,Renting,East Midlands,2019-01-03
+C00618,56,Part-time,14100,Mortgage,Yorkshire and the Humber,2024-11-29
+C00619,68,Full-time,42600,Mortgage,South West,2024-11-04
+C00620,27,Full-time,27600,Renting,Wales,2024-10-26
+C00621,66,Full-time,24500,Renting,North West,2018-08-19
+C00622,59,Full-time,20100,Owner,Northern Ireland,2017-06-04
+C00623,45,Unemployed,9000,Mortgage,London,2023-09-14
+C00624,70,Retired,22600,Mortgage,North East,2024-05-14
+C00625,39,Full-time,48500,Renting,South West,2023-11-25
+C00626,64,Full-time,43300,Mortgage,East of England,2023-07-29
+C00627,54,Full-time,35700,Renting,East Midlands,2023-07-16
+C00628,43,Student,9000,Mortgage,Scotland,2021-07-13
+C00629,21,Full-time,28600,Owner,East Midlands,2020-04-20
+C00630,28,Self-employed,54700,Renting,Scotland,2021-03-25
+C00631,51,Self-employed,29200,Renting,North West,2017-04-23
+C00632,28,Full-time,20200,Mortgage,East of England,2024-11-12
+C00633,72,Full-time,64100,Owner,East of England,2019-12-15
+C00634,39,Full-time,65600,Owner,North West,2019-01-02
+C00635,41,Full-time,47000,Living with family,East of England,2024-08-30
+C00636,52,Self-employed,23700,Mortgage,East of England,2019-07-28
+C00637,36,Retired,11300,Owner,Wales,2017-11-18
+C00638,63,Full-time,26800,Living with family,West Midlands,2023-06-12
+C00639,52,Full-time,47100,Mortgage,Scotland,2025-05-31
+C00640,29,Full-time,48300,Renting,East Midlands,2022-08-21
+C00641,46,Retired,27500,Owner,North West,2022-10-24
+C00642,41,Self-employed,34000,Renting,South West,2019-11-30
+C00643,56,Full-time,26700,Mortgage,Northern Ireland,2021-09-13
+C00644,69,Full-time,45300,Owner,Scotland,2018-06-22
+C00645,64,Full-time,20300,Mortgage,Yorkshire and the Humber,2021-11-06
+C00646,33,Full-time,41300,Mortgage,North East,2024-01-28
+C00647,55,Self-employed,42500,Renting,London,2023-05-15
+C00648,46,Full-time,22300,Mortgage,South East,2024-01-24
+C00649,49,Self-employed,23200,Renting,East Midlands,2019-11-22
+C00650,22,Full-time,21700,Renting,Scotland,2023-06-21
+C00651,62,Part-time,13200,Mortgage,North West,2025-04-05
+C00652,26,Full-time,19800,Owner,Wales,2018-11-18
+C00653,72,Unemployed,9000,Mortgage,South East,2017-10-20
+C00654,31,Full-time,20500,Renting,Wales,2023-10-16
+C00655,46,Full-time,22700,Mortgage,North East,2023-08-02
+C00656,49,Full-time,52200,Living with family,Northern Ireland,2024-11-10
+C00657,26,Full-time,28400,Living with family,North East,2022-04-23
+C00658,24,Full-time,22100,Owner,Scotland,2019-12-12
+C00659,30,Full-time,53500,Mortgage,West Midlands,2025-04-10
+C00660,49,Part-time,28100,Mortgage,West Midlands,2023-01-24
+C00661,56,Full-time,16700,Renting,Scotland,2024-02-18
+C00662,48,Full-time,36200,Mortgage,East of England,2023-01-20
+C00663,72,Full-time,24100,Owner,London,2017-02-13
+C00664,54,Retired,28000,Mortgage,Northern Ireland,2017-02-04
+C00665,52,Unemployed,9000,Mortgage,Scotland,2020-04-14
+C00666,35,Self-employed,32500,Living with family,Yorkshire and the Humber,2021-11-26
+C00667,36,Full-time,41800,Mortgage,South East,2019-12-14
+C00668,48,Part-time,19800,Renting,Wales,2024-10-13
+C00669,38,Full-time,82700,Mortgage,South West,2017-10-08
+C00670,29,Full-time,40900,Mortgage,North West,2023-12-26
+C00671,33,Full-time,25600,Mortgage,East of England,2017-02-03
+C00672,26,Full-time,30800,Mortgage,East Midlands,2022-08-04
+C00673,50,Self-employed,38900,Mortgage,South East,2021-05-27
+C00674,55,Full-time,13300,Mortgage,London,2025-04-10
+C00675,33,Full-time,48000,Living with family,Yorkshire and the Humber,2022-04-21
+C00676,64,Student,18500,Renting,West Midlands,2018-05-16
+C00677,51,Part-time,26600,Owner,Yorkshire and the Humber,2024-02-06
+C00678,41,Full-time,53600,Mortgage,London,2019-09-23
+C00679,23,Part-time,29800,Owner,East of England,2018-01-02
+C00680,31,Full-time,38500,Living with family,London,2024-01-05
+C00681,24,Full-time,17400,Owner,East of England,2022-06-22
+C00682,41,Student,23200,Renting,Northern Ireland,2021-12-02
+C00683,33,Full-time,22000,Mortgage,North West,2017-06-11
+C00684,66,Full-time,18400,Mortgage,North East,2019-02-04
+C00685,43,Full-time,25800,Renting,South West,2023-03-22
+C00686,25,Full-time,25000,Renting,London,2022-02-03
+C00687,70,Part-time,16600,Owner,Scotland,2021-01-31
+C00688,36,Full-time,42000,Renting,South West,2023-03-09
+C00689,60,Full-time,28000,Owner,South East,2024-05-22
+C00690,23,Retired,11900,Owner,Wales,2023-05-28
+C00691,45,Part-time,19900,Mortgage,East of England,2021-02-09
+C00692,59,Self-employed,50200,Renting,North East,2021-01-18
+C00693,68,Unemployed,9000,Renting,West Midlands,2023-12-02
+C00694,54,Full-time,19300,Living with family,South East,2022-10-29
+C00695,27,Self-employed,31900,Renting,Scotland,2019-10-16
+C00696,61,Unemployed,9000,Renting,Scotland,2024-02-29
+C00697,43,Self-employed,40700,Owner,North East,2019-01-09
+C00698,46,Full-time,40200,Renting,East Midlands,2020-12-14
+C00699,56,Student,9000,Renting,Northern Ireland,2021-10-30
+C00700,41,Part-time,19800,Renting,West Midlands,2025-05-08
+C00701,44,Student,9000,Renting,Scotland,2020-03-11
+C00702,22,Full-time,25400,Renting,Northern Ireland,2017-03-30
+C00703,38,Unemployed,9000,Renting,London,2018-01-22
+C00704,50,Full-time,19900,Renting,West Midlands,2019-08-13
+C00705,72,Full-time,35200,Mortgage,Northern Ireland,2017-11-13
+C00706,41,Self-employed,43800,Living with family,Wales,2023-09-05
+C00707,40,Full-time,45600,Renting,East Midlands,2020-10-01
+C00708,48,Full-time,16900,Renting,Wales,2017-02-16
+C00709,70,Part-time,9000,Mortgage,South West,2023-05-03
+C00710,41,Full-time,41600,Mortgage,Scotland,2023-09-04
+C00711,53,Full-time,24200,Owner,South East,2020-10-08
+C00712,51,Part-time,10400,Owner,Yorkshire and the Humber,2022-08-18
+C00713,70,Self-employed,45800,Mortgage,Wales,2021-06-08
+C00714,57,Full-time,43500,Mortgage,West Midlands,2017-10-21
+C00715,70,Full-time,43400,Owner,Yorkshire and the Humber,2021-08-22
+C00716,44,Full-time,22000,Owner,South West,2020-06-02
+C00717,43,Part-time,36700,Owner,East of England,2017-07-03
+C00718,33,Self-employed,11700,Owner,London,2025-04-18
+C00719,36,Unemployed,9200,Mortgage,East Midlands,2017-04-04
+C00720,34,Self-employed,19000,Renting,North West,2023-02-26
+C00721,60,Self-employed,12400,Owner,Wales,2023-07-16
+C00722,54,Full-time,21700,Renting,West Midlands,2023-12-07
+C00723,24,Full-time,44800,Living with family,South East,2021-01-15
+C00724,22,Full-time,50200,Living with family,Northern Ireland,2022-09-14
+C00725,27,Unemployed,9000,Owner,North East,2019-03-26
+C00726,50,Part-time,22100,Living with family,East Midlands,2020-06-02
+C00727,52,Full-time,20700,Mortgage,West Midlands,2024-01-05
+C00728,36,Student,15500,Owner,Yorkshire and the Humber,2019-11-22
+C00729,22,Unemployed,12100,Mortgage,Wales,2021-05-29
+C00730,29,Full-time,39100,Mortgage,Scotland,2019-09-12
+C00731,30,Full-time,21500,Mortgage,East of England,2018-06-24
+C00732,62,Full-time,36400,Renting,Northern Ireland,2020-06-19
+C00733,66,Unemployed,13500,Living with family,Wales,2018-08-18
+C00734,57,Unemployed,9000,Living with family,South West,2018-04-30
+C00735,41,Retired,31000,Renting,Northern Ireland,2024-02-22
+C00736,38,Full-time,23500,Owner,Scotland,2023-11-12
+C00737,38,Part-time,23100,Mortgage,East Midlands,2017-04-17
+C00738,26,Self-employed,29900,Renting,Wales,2024-12-26
+C00739,44,Full-time,26300,Owner,London,2019-07-16
+C00740,47,Self-employed,23900,Living with family,South East,2019-04-18
+C00741,32,Unemployed,9000,Mortgage,Yorkshire and the Humber,2019-10-08
+C00742,46,Self-employed,49800,Renting,Scotland,2021-06-03
+C00743,68,Part-time,20100,Renting,North East,2017-06-07
+C00744,27,Full-time,22900,Renting,Wales,2022-10-16
+C00745,24,Full-time,20700,Renting,North West,2020-03-17
+C00746,31,Full-time,34000,Mortgage,North West,2018-08-06
+C00747,62,Full-time,37600,Renting,North East,2024-10-22
+C00748,29,Full-time,27000,Mortgage,East of England,2024-12-28
+C00749,50,Full-time,21100,Renting,Northern Ireland,2018-11-03
+C00750,67,Full-time,18000,Mortgage,Northern Ireland,2022-11-16
+C00751,45,Self-employed,17300,Owner,East Midlands,2018-12-01
+C00752,57,Retired,26000,Owner,London,2024-12-26
+C00753,47,Full-time,25400,Living with family,London,2019-04-11
+C00754,60,Self-employed,30800,Renting,East of England,2022-07-15
+C00755,34,Part-time,18000,Owner,London,2023-09-25
+C00756,36,Retired,11700,Renting,London,2019-05-01
+C00757,32,Full-time,35100,Renting,Scotland,2024-06-25
+C00758,59,Full-time,28700,Renting,Wales,2023-11-09
+C00759,65,Self-employed,35200,Living with family,Scotland,2025-05-28
+C00760,44,Unemployed,9000,Mortgage,South East,2021-04-02
+C00761,69,Full-time,32800,Owner,West Midlands,2024-10-16
+C00762,42,Full-time,33000,Renting,Scotland,2018-03-24
+C00763,67,Student,9500,Renting,Northern Ireland,2023-10-14
+C00764,39,Full-time,44600,Renting,East Midlands,2023-12-28
+C00765,29,Part-time,18400,Mortgage,Scotland,2019-01-07
+C00766,35,Self-employed,28100,Renting,East of England,2024-02-25
+C00767,21,Part-time,22600,Owner,North East,2020-05-14
+C00768,56,Full-time,19900,Renting,South West,2017-04-30
+C00769,33,Full-time,21200,Living with family,Wales,2017-05-26
+C00770,29,Full-time,77000,Renting,North West,2020-10-04
+C00771,71,Retired,19300,Renting,North East,2023-03-25
+C00772,22,Full-time,63300,Living with family,South East,2020-12-19
+C00773,30,Full-time,57600,Renting,South West,2021-05-15
+C00774,59,Full-time,42500,Renting,London,2024-12-17
+C00775,38,Full-time,30900,Mortgage,East of England,2020-05-24
+C00776,54,Full-time,29700,Mortgage,South West,2022-08-11
+C00777,33,Full-time,28000,Mortgage,South West,2020-09-02
+C00778,70,Retired,21800,Renting,Yorkshire and the Humber,2022-02-25
+C00779,66,Retired,12100,Owner,South East,2023-09-01
+C00780,42,Full-time,14900,Renting,London,2020-07-03
+C00781,57,Self-employed,35500,Mortgage,West Midlands,2020-03-19
+C00782,55,Full-time,29400,Owner,South East,2020-01-26
+C00783,21,Student,9800,Renting,East Midlands,2023-03-01
+C00784,38,Full-time,38600,Mortgage,West Midlands,2017-10-19
+C00785,60,Unemployed,9000,Owner,London,2024-07-29
+C00786,27,Full-time,18300,Renting,Wales,2023-08-25
+C00787,65,Self-employed,35300,Renting,Wales,2024-12-30
+C00788,72,Full-time,30100,Renting,North West,2024-11-01
+C00789,27,Full-time,50700,Mortgage,East of England,2019-08-08
+C00790,30,Retired,52400,Mortgage,Wales,2024-11-05
+C00791,42,Self-employed,53200,Owner,South East,2022-05-01
+C00792,43,Full-time,45000,Mortgage,South West,2023-06-12
+C00793,53,Full-time,21100,Renting,North West,2022-12-23
+C00794,46,Part-time,14200,Owner,Yorkshire and the Humber,2022-05-30
+C00795,25,Full-time,56100,Renting,Scotland,2021-11-19
+C00796,71,Full-time,37200,Renting,Northern Ireland,2025-04-17
+C00797,57,Retired,9000,Mortgage,North West,2018-02-04
+C00798,32,Full-time,25900,Renting,Yorkshire and the Humber,2023-09-09
+C00799,41,Full-time,35500,Renting,Wales,2023-07-07
+C00800,72,Full-time,22500,Renting,Scotland,2021-05-17
+C00801,57,Full-time,14600,Renting,Northern Ireland,2021-11-16
+C00802,43,Student,11000,Mortgage,West Midlands,2018-06-07
+C00803,24,Full-time,32300,Renting,South East,2021-01-11
+C00804,39,Retired,9400,Mortgage,Northern Ireland,2020-07-27
+C00805,45,Full-time,29100,Owner,East of England,2018-07-24
+C00806,56,Full-time,36100,Owner,South West,2017-03-06
+C00807,67,Retired,13400,Renting,Northern Ireland,2022-02-11
+C00808,59,Unemployed,9200,Mortgage,Yorkshire and the Humber,2022-01-18
+C00809,43,Full-time,29200,Mortgage,East of England,2025-03-13
+C00810,66,Full-time,26600,Mortgage,Scotland,2017-06-05
+C00811,51,Self-employed,17400,Renting,Northern Ireland,2018-08-05
+C00812,67,Full-time,21800,Renting,South East,2023-11-04
+C00813,36,Full-time,12700,Renting,Scotland,2020-07-03
+C00814,24,Unemployed,9000,Mortgage,Scotland,2022-04-06
+C00815,67,Full-time,25600,Renting,Northern Ireland,2023-09-14
+C00816,40,Self-employed,32700,Mortgage,Scotland,2018-11-24
+C00817,24,Part-time,10100,Owner,South East,2022-06-09
+C00818,29,Full-time,45100,Owner,West Midlands,2020-02-25
+C00819,37,Full-time,21600,Renting,Wales,2018-09-12
+C00820,49,Full-time,24200,Renting,East Midlands,2017-05-16
+C00821,26,Student,14100,Renting,Yorkshire and the Humber,2025-06-11
+C00822,70,Full-time,48700,Owner,Northern Ireland,2023-06-25
+C00823,43,Full-time,11300,Owner,Yorkshire and the Humber,2022-03-16
+C00824,51,Full-time,66800,Renting,Wales,2021-04-05
+C00825,66,Full-time,21000,Mortgage,North West,2020-03-28
+C00826,45,Self-employed,16300,Renting,West Midlands,2020-10-04
+C00827,38,Self-employed,19700,Mortgage,Northern Ireland,2024-07-28
+C00828,36,Self-employed,33800,Mortgage,South West,2024-09-28
+C00829,41,Full-time,68500,Owner,North East,2018-02-05
+C00830,27,Self-employed,20400,Mortgage,London,2017-05-20
+C00831,60,Full-time,44700,Owner,South West,2023-10-13
+C00832,45,Part-time,37900,Living with family,Northern Ireland,2018-03-31
+C00833,32,Full-time,20800,Renting,Yorkshire and the Humber,2020-02-07
+C00834,65,Unemployed,10500,Owner,West Midlands,2017-10-31
+C00835,70,Full-time,11400,Owner,North West,2017-10-12
+C00836,33,Part-time,11400,Owner,East of England,2021-11-02
+C00837,60,Part-time,20000,Mortgage,South West,2022-08-01
+C00838,62,Part-time,10200,Living with family,London,2023-06-12
+C00839,53,Self-employed,46300,Mortgage,South East,2025-02-28
+C00840,55,Full-time,23300,Renting,Scotland,2018-05-12
+C00841,55,Unemployed,9000,Mortgage,Wales,2024-02-03
+C00842,26,Full-time,46900,Renting,Wales,2020-04-02
+C00843,33,Full-time,17400,Mortgage,Yorkshire and the Humber,2024-10-21
+C00844,27,Part-time,16500,Renting,East of England,2025-03-31
+C00845,29,Full-time,22300,Renting,West Midlands,2024-03-20
+C00846,52,Full-time,49500,Living with family,East Midlands,2017-06-01
+C00847,24,Full-time,41300,Mortgage,Wales,2024-05-02
+C00848,54,Full-time,92500,Owner,East of England,2023-07-02
+C00849,25,Full-time,13900,Mortgage,London,2023-12-08
+C00850,36,Self-employed,22000,Owner,South East,2020-06-12
+C00851,50,Part-time,24500,Renting,East of England,2023-11-27
+C00852,25,Self-employed,22900,Living with family,Yorkshire and the Humber,2024-08-10
+C00853,41,Full-time,42400,Mortgage,London,2019-05-24
+C00854,58,Full-time,19500,Renting,Northern Ireland,2018-11-20
+C00855,44,Part-time,9800,Owner,Wales,2018-02-14
+C00856,60,Full-time,34300,Renting,Northern Ireland,2022-05-04
+C00857,29,Full-time,38900,Mortgage,Scotland,2018-12-16
+C00858,65,Full-time,18900,Living with family,West Midlands,2024-01-13
+C00859,43,Full-time,32800,Living with family,Scotland,2018-01-27
+C00860,44,Retired,17300,Mortgage,East of England,2017-08-06
+C00861,28,Self-employed,30300,Renting,London,2017-06-26
+C00862,62,Full-time,23000,Renting,London,2022-01-31
+C00863,27,Self-employed,47600,Owner,Northern Ireland,2019-08-22
+C00864,49,Part-time,15700,Renting,East of England,2020-08-27
+C00865,70,Full-time,23500,Mortgage,Yorkshire and the Humber,2019-03-31
+C00866,35,Full-time,33200,Mortgage,Scotland,2019-06-05
+C00867,50,Full-time,25900,Mortgage,West Midlands,2021-01-08
+C00868,33,Full-time,25600,Mortgage,South West,2021-09-10
+C00869,69,Full-time,65800,Renting,Scotland,2024-02-27
+C00870,31,Part-time,19600,Mortgage,North West,2022-11-08
+C00871,34,Part-time,26700,Renting,East of England,2025-04-04
+C00872,36,Full-time,54700,Renting,Scotland,2018-09-03
+C00873,21,Full-time,44600,Mortgage,North West,2021-06-04
+C00874,72,Self-employed,48800,Mortgage,London,2023-04-07
+C00875,65,Self-employed,19800,Owner,Wales,2022-05-20
+C00876,40,Full-time,28800,Renting,North West,2022-02-07
+C00877,70,Full-time,37600,Renting,North West,2024-01-12
+C00878,66,Part-time,29300,Owner,West Midlands,2021-10-11
+C00879,65,Unemployed,9100,Renting,Scotland,2017-11-28
+C00880,42,Self-employed,103300,Owner,North West,2021-02-06
+C00881,60,Full-time,23100,Renting,Northern Ireland,2023-04-16
+C00882,70,Full-time,17500,Living with family,Northern Ireland,2023-07-05
+C00883,34,Self-employed,41700,Living with family,Wales,2022-08-25
+C00884,48,Full-time,18500,Mortgage,South East,2022-11-28
+C00885,51,Self-employed,41600,Mortgage,East Midlands,2023-12-19
+C00886,72,Self-employed,44600,Living with family,South East,2017-12-24
+C00887,46,Unemployed,9000,Renting,South West,2022-07-26
+C00888,34,Full-time,35600,Living with family,South West,2023-01-27
+C00889,51,Full-time,27400,Mortgage,London,2017-09-15
+C00890,72,Full-time,27900,Renting,North West,2020-08-29
+C00891,58,Part-time,19600,Mortgage,South West,2023-05-13
+C00892,71,Full-time,41400,Mortgage,London,2020-03-26
+C00893,30,Full-time,29800,Living with family,North East,2024-12-25
+C00894,39,Full-time,13100,Living with family,South West,2018-09-21
+C00895,36,Full-time,28800,Mortgage,London,2024-12-06
+C00896,63,Full-time,25600,Renting,North East,2018-10-28
+C00897,40,Full-time,69000,Mortgage,Northern Ireland,2024-04-05
+C00898,39,Full-time,16600,Living with family,East Midlands,2021-12-16
+C00899,65,Full-time,30500,Renting,West Midlands,2018-04-24
+C00900,22,Full-time,49800,Owner,Scotland,2017-08-14
+C00901,62,Full-time,34000,Renting,London,2019-03-13
+C00902,26,Full-time,27300,Owner,Yorkshire and the Humber,2022-09-28
+C00903,33,Full-time,36500,Owner,East Midlands,2024-06-24
+C00904,46,Full-time,47800,Mortgage,East Midlands,2020-03-11
+C00905,43,Full-time,28200,Mortgage,Northern Ireland,2021-12-25
+C00906,47,Self-employed,13400,Living with family,Northern Ireland,2021-10-03
+C00907,47,Full-time,33400,Mortgage,North East,2022-04-29
+C00908,42,Full-time,18100,Living with family,South West,2021-08-25
+C00909,56,Full-time,57400,Mortgage,West Midlands,2021-04-13
+C00910,56,Full-time,44300,Renting,North East,2022-07-17
+C00911,68,Full-time,50600,Renting,Yorkshire and the Humber,2020-03-24
+C00912,32,Full-time,37600,Owner,North West,2020-02-10
+C00913,25,Part-time,15100,Mortgage,Wales,2019-11-23
+C00914,64,Full-time,36800,Mortgage,London,2023-06-15
+C00915,37,Full-time,18800,Renting,East Midlands,2018-07-09
+C00916,31,Full-time,23100,Living with family,West Midlands,2017-07-19
+C00917,39,Full-time,62000,Renting,South East,2019-01-21
+C00918,59,Self-employed,40400,Renting,West Midlands,2024-09-06
+C00919,38,Self-employed,36400,Renting,London,2018-08-12
+C00920,29,Full-time,25600,Mortgage,South East,2018-10-30
+C00921,34,Full-time,23800,Living with family,Northern Ireland,2023-11-18
+C00922,54,Retired,32300,Renting,North West,2021-09-06
+C00923,25,Full-time,21200,Owner,Scotland,2021-12-16
+C00924,54,Self-employed,20400,Owner,East of England,2018-05-01
+C00925,29,Retired,13000,Owner,South East,2018-06-18
+C00926,48,Self-employed,39300,Renting,Yorkshire and the Humber,2025-06-30
+C00927,23,Full-time,35500,Living with family,South East,2017-06-27
+C00928,40,Part-time,45900,Living with family,Scotland,2019-04-22
+C00929,33,Full-time,27300,Renting,Scotland,2020-02-11
+C00930,43,Full-time,37000,Owner,London,2023-06-27
+C00931,54,Full-time,22300,Living with family,London,2023-01-10
+C00932,67,Full-time,19900,Renting,Northern Ireland,2021-02-10
+C00933,58,Full-time,36000,Renting,Yorkshire and the Humber,2021-04-04
+C00934,34,Full-time,23000,Mortgage,South East,2022-03-24
+C00935,54,Full-time,61500,Renting,South East,2017-06-16
+C00936,41,Full-time,26300,Renting,North West,2024-09-15
+C00937,35,Part-time,9000,Mortgage,North West,2017-10-13
+C00938,64,Full-time,38600,Renting,South East,2024-08-03
+C00939,28,Full-time,25700,Owner,South East,2018-11-23
+C00940,44,Student,9000,Living with family,East of England,2018-05-18
+C00941,48,Self-employed,17100,Renting,Wales,2020-01-24
+C00942,46,Full-time,18800,Owner,North West,2022-06-28
+C00943,35,Part-time,14000,Owner,Scotland,2023-12-23
+C00944,27,Self-employed,40200,Mortgage,East of England,2022-03-24
+C00945,39,Part-time,18400,Mortgage,North East,2023-01-24
+C00946,22,Student,9000,Living with family,North West,2021-04-21
+C00947,41,Retired,17800,Owner,West Midlands,2024-05-24
+C00948,66,Full-time,28700,Mortgage,Scotland,2018-03-25
+C00949,64,Full-time,33900,Mortgage,South West,2023-04-22
+C00950,53,Full-time,19800,Mortgage,East Midlands,2024-08-02
+C00951,70,Student,9000,Owner,East Midlands,2021-02-09
+C00952,72,Self-employed,27100,Mortgage,Yorkshire and the Humber,2021-01-03
+C00953,43,Full-time,24000,Mortgage,Northern Ireland,2017-12-14
+C00954,25,Retired,13000,Renting,North West,2017-06-03
+C00955,63,Retired,31700,Mortgage,North West,2024-10-21
+C00956,58,Full-time,22300,Mortgage,North West,2018-02-05
+C00957,27,Self-employed,19700,Renting,East Midlands,2024-06-26
+C00958,31,Part-time,15400,Mortgage,North East,2017-11-05
+C00959,34,Full-time,28100,Renting,Northern Ireland,2018-01-12
+C00960,58,Full-time,27100,Renting,Yorkshire and the Humber,2022-05-01
+C00961,34,Full-time,31200,Renting,East of England,2020-07-07
+C00962,47,Full-time,37000,Renting,London,2019-01-10
+C00963,61,Self-employed,60100,Mortgage,North West,2025-04-29
+C00964,38,Unemployed,9000,Renting,Scotland,2021-11-12
+C00965,67,Part-time,19100,Owner,Northern Ireland,2018-09-09
+C00966,64,Self-employed,48600,Renting,Wales,2017-09-21
+C00967,34,Retired,14500,Owner,Scotland,2024-09-14
+C00968,36,Full-time,21400,Mortgage,North West,2020-06-25
+C00969,52,Part-time,16200,Owner,West Midlands,2018-10-15
+C00970,29,Full-time,42300,Renting,London,2024-03-24
+C00971,67,Full-time,13800,Renting,East Midlands,2021-07-26
+C00972,63,Part-time,22800,Owner,North East,2025-03-28
+C00973,28,Full-time,48400,Living with family,Scotland,2019-09-03
+C00974,28,Self-employed,13100,Renting,Northern Ireland,2025-05-24
+C00975,36,Unemployed,9000,Mortgage,North West,2020-01-30
+C00976,47,Full-time,35500,Mortgage,East Midlands,2018-04-08
+C00977,55,Full-time,21400,Renting,Wales,2017-03-28
+C00978,59,Full-time,77700,Owner,East of England,2024-07-13
+C00979,37,Part-time,10600,Owner,North West,2019-08-27
+C00980,45,Full-time,49200,Living with family,East of England,2025-06-27
+C00981,40,Full-time,71900,Renting,London,2021-07-23
+C00982,38,Retired,17900,Renting,Yorkshire and the Humber,2025-01-17
+C00983,27,Retired,25400,Mortgage,Northern Ireland,2023-10-03
+C00984,56,Self-employed,29900,Owner,South West,2024-03-12
+C00985,61,Full-time,22200,Renting,South West,2018-03-30
+C00986,36,Full-time,61900,Mortgage,Northern Ireland,2022-05-14
+C00987,29,Full-time,71500,Renting,South East,2019-03-25
+C00988,47,Full-time,27200,Renting,East of England,2023-05-26
+C00989,22,Unemployed,22100,Living with family,West Midlands,2019-03-24
+C00990,65,Retired,20400,Living with family,Scotland,2018-11-28
+C00991,28,Full-time,33900,Living with family,North West,2024-07-22
+C00992,28,Full-time,43100,Renting,South West,2021-04-14
+C00993,48,Retired,11100,Mortgage,South West,2021-08-01
+C00994,22,Full-time,19200,Living with family,Scotland,2021-02-23
+C00995,64,Part-time,10200,Renting,Yorkshire and the Humber,2024-10-09
+C00996,64,Full-time,26500,Renting,South East,2017-10-27
+C00997,56,Full-time,26200,Living with family,Wales,2023-10-20
+C00998,72,Part-time,11300,Mortgage,Wales,2021-06-05
+C00999,44,Full-time,23000,Mortgage,North West,2020-10-21
+C01000,29,Full-time,41300,Mortgage,London,2020-07-07
+C01001,29,Full-time,51500,Mortgage,West Midlands,2021-10-28
+C01002,37,Part-time,24500,Mortgage,East Midlands,2018-11-07
+C01003,68,Student,11800,Renting,Wales,2024-05-16
+C01004,72,Full-time,19500,Owner,Yorkshire and the Humber,2022-03-29
+C01005,28,Student,9000,Mortgage,South East,2022-07-13
+C01006,67,Retired,26300,Owner,West Midlands,2022-09-15
+C01007,57,Unemployed,9100,Living with family,Scotland,2022-11-25
+C01008,32,Full-time,104200,Owner,Wales,2024-08-22
+C01009,28,Full-time,129500,Renting,London,2018-09-22
+C01010,26,Full-time,42200,Renting,Scotland,2020-01-09
+C01011,63,Full-time,51900,Renting,Scotland,2025-03-27
+C01012,29,Full-time,26800,Owner,Yorkshire and the Humber,2023-10-03
+C01013,26,Full-time,42900,Renting,Wales,2020-03-13
+C01014,69,Student,9000,Renting,West Midlands,2025-04-03
+C01015,64,Part-time,16500,Mortgage,North West,2019-03-30
+C01016,49,Retired,17800,Mortgage,Yorkshire and the Humber,2025-06-26
+C01017,72,Full-time,16100,Owner,East Midlands,2022-10-04
+C01018,50,Self-employed,46200,Living with family,Wales,2022-11-30
+C01019,62,Full-time,23300,Living with family,West Midlands,2022-05-11
+C01020,30,Student,11400,Mortgage,West Midlands,2021-10-18
+C01021,57,Full-time,18300,Owner,Northern Ireland,2024-05-30
+C01022,57,Retired,14200,Renting,South East,2017-03-08
+C01023,68,Part-time,13700,Mortgage,Yorkshire and the Humber,2017-12-08
+C01024,66,Full-time,35100,Renting,West Midlands,2023-12-31
+C01025,42,Student,13200,Mortgage,Scotland,2025-05-18
+C01026,37,Retired,9700,Owner,London,2018-04-23
+C01027,31,Part-time,17700,Renting,Scotland,2025-05-07
+C01028,67,Full-time,22300,Renting,West Midlands,2021-06-06
+C01029,26,Full-time,44000,Renting,East of England,2024-04-15
+C01030,48,Retired,33900,Owner,South West,2022-03-14
+C01031,51,Full-time,43200,Mortgage,North West,2017-03-22
+C01032,58,Full-time,12200,Mortgage,London,2020-09-29
+C01033,27,Part-time,51800,Renting,West Midlands,2023-03-21
+C01034,23,Full-time,30200,Renting,North West,2024-08-11
+C01035,35,Self-employed,32200,Mortgage,West Midlands,2017-09-18
+C01036,62,Full-time,29800,Living with family,North West,2020-11-21
+C01037,65,Full-time,11900,Mortgage,East of England,2021-11-30
+C01038,53,Full-time,50000,Renting,Wales,2025-01-08
+C01039,50,Full-time,17800,Living with family,Wales,2024-07-20
+C01040,68,Full-time,14900,Owner,West Midlands,2019-04-29
+C01041,65,Self-employed,35900,Mortgage,North West,2023-10-18
+C01042,27,Self-employed,60900,Mortgage,London,2023-03-31
+C01043,22,Full-time,17500,Owner,London,2022-08-25
+C01044,72,Full-time,26900,Owner,North West,2019-07-07
+C01045,37,Student,24100,Renting,West Midlands,2023-04-01
+C01046,30,Retired,38600,Owner,North West,2017-07-26
+C01047,72,Full-time,41700,Owner,Scotland,2023-11-06
+C01048,71,Retired,9200,Mortgage,Wales,2018-11-16
+C01049,28,Retired,14000,Mortgage,South East,2025-03-20
+C01050,30,Part-time,16000,Renting,Yorkshire and the Humber,2021-12-04
+C01051,70,Self-employed,11100,Mortgage,South West,2022-08-31
+C01052,26,Full-time,41200,Renting,South West,2019-10-03
+C01053,69,Self-employed,28700,Renting,Yorkshire and the Humber,2021-08-21
+C01054,50,Student,9700,Living with family,South West,2021-12-18
+C01055,70,Full-time,19400,Living with family,Yorkshire and the Humber,2018-11-05
+C01056,24,Full-time,16500,Living with family,Wales,2024-12-31
+C01057,54,Student,9000,Renting,Northern Ireland,2020-05-31
+C01058,68,Full-time,15500,Living with family,South West,2023-11-06
+C01059,65,Full-time,83300,Renting,Wales,2023-12-08
+C01060,49,Self-employed,28300,Mortgage,North East,2017-06-01
+C01061,42,Full-time,32100,Mortgage,North East,2022-09-27
+C01062,40,Full-time,39300,Owner,Scotland,2023-01-21
+C01063,37,Full-time,67200,Living with family,Northern Ireland,2018-03-29
+C01064,24,Retired,12800,Owner,Wales,2025-06-26
+C01065,28,Full-time,32800,Mortgage,Northern Ireland,2019-08-26
+C01066,58,Part-time,42100,Renting,East of England,2023-09-06
+C01067,43,Full-time,62200,Renting,Northern Ireland,2018-07-28
+C01068,45,Full-time,23200,Renting,North West,2021-01-19
+C01069,27,Full-time,28100,Owner,South West,2021-10-07
+C01070,51,Full-time,26100,Renting,Scotland,2019-12-17
+C01071,52,Part-time,17200,Mortgage,Northern Ireland,2022-06-09
+C01072,50,Full-time,98400,Owner,North West,2019-05-21
+C01073,51,Full-time,17000,Living with family,Scotland,2018-05-02
+C01074,47,Full-time,26900,Renting,East Midlands,2018-04-28
+C01075,40,Student,9000,Renting,Scotland,2018-08-06
+C01076,47,Full-time,30700,Mortgage,Yorkshire and the Humber,2017-07-03
+C01077,51,Part-time,30900,Renting,Northern Ireland,2022-05-01
+C01078,59,Full-time,14400,Renting,North West,2024-06-25
+C01079,30,Retired,9500,Renting,Yorkshire and the Humber,2021-08-05
+C01080,35,Unemployed,9000,Renting,Northern Ireland,2021-12-20
+C01081,38,Part-time,48800,Renting,West Midlands,2024-12-07
+C01082,56,Part-time,21000,Living with family,Scotland,2023-01-29
+C01083,69,Full-time,33100,Mortgage,South East,2017-03-18
+C01084,63,Unemployed,10400,Renting,North West,2023-07-02
+C01085,26,Self-employed,35600,Owner,East Midlands,2017-04-06
+C01086,48,Full-time,14200,Mortgage,South East,2018-01-08
+C01087,27,Full-time,25300,Renting,West Midlands,2018-09-24
+C01088,47,Self-employed,13100,Mortgage,East Midlands,2018-02-09
+C01089,30,Full-time,24900,Renting,London,2018-05-11
+C01090,33,Full-time,34200,Mortgage,Yorkshire and the Humber,2022-08-29
+C01091,28,Full-time,22700,Owner,Yorkshire and the Humber,2017-04-29
+C01092,61,Full-time,46600,Living with family,South East,2024-07-28
+C01093,36,Self-employed,35400,Renting,South East,2022-01-01
+C01094,61,Full-time,40000,Renting,East of England,2018-11-20
+C01095,55,Student,20700,Owner,Scotland,2022-03-19
+C01096,39,Part-time,29100,Mortgage,Yorkshire and the Humber,2024-08-17
+C01097,43,Retired,15200,Renting,West Midlands,2017-10-14
+C01098,26,Full-time,22100,Renting,Yorkshire and the Humber,2020-02-19
+C01099,34,Part-time,31200,Renting,Wales,2020-11-04
+C01100,37,Student,11600,Renting,East Midlands,2020-08-10
+C01101,34,Full-time,33500,Renting,London,2024-04-01
+C01102,59,Full-time,79900,Mortgage,Northern Ireland,2024-10-23
+C01103,52,Self-employed,35600,Renting,North East,2017-11-14
+C01104,22,Unemployed,12000,Owner,Scotland,2021-03-22
+C01105,43,Full-time,27400,Owner,London,2025-05-02
+C01106,69,Full-time,51400,Owner,Wales,2023-11-18
+C01107,40,Self-employed,30400,Renting,East of England,2017-01-30
+C01108,61,Full-time,60100,Mortgage,East of England,2023-03-11
+C01109,63,Self-employed,43300,Owner,South West,2023-08-07
+C01110,68,Full-time,20100,Mortgage,Northern Ireland,2022-11-13
+C01111,71,Full-time,40900,Living with family,Yorkshire and the Humber,2017-01-09
+C01112,62,Self-employed,68500,Mortgage,West Midlands,2021-07-25
+C01113,28,Self-employed,29800,Renting,East of England,2025-02-02
+C01114,24,Full-time,27700,Owner,East Midlands,2019-03-09
+C01115,26,Retired,9400,Living with family,East of England,2019-10-21
+C01116,31,Full-time,16300,Owner,East Midlands,2024-01-10
+C01117,37,Full-time,18900,Renting,North East,2020-09-28
+C01118,71,Full-time,13600,Mortgage,Wales,2018-01-27
+C01119,49,Part-time,11000,Renting,South West,2017-09-24
+C01120,24,Unemployed,9000,Renting,South East,2017-09-27
+C01121,64,Full-time,25400,Mortgage,Wales,2023-09-22
+C01122,60,Full-time,20000,Renting,South East,2023-12-12
+C01123,42,Part-time,21400,Mortgage,East of England,2023-08-05
+C01124,27,Full-time,33500,Renting,Scotland,2019-03-05
+C01125,29,Part-time,13400,Renting,South West,2021-12-27
+C01126,36,Full-time,35400,Renting,West Midlands,2021-01-05
+C01127,58,Retired,23900,Mortgage,West Midlands,2020-11-05
+C01128,44,Student,9700,Owner,North East,2019-08-31
+C01129,56,Retired,17300,Mortgage,South East,2019-04-05
+C01130,42,Full-time,29200,Mortgage,East Midlands,2024-10-07
+C01131,58,Part-time,15500,Mortgage,North West,2018-03-06
+C01132,71,Unemployed,9000,Renting,East of England,2024-10-10
+C01133,50,Part-time,9000,Living with family,Northern Ireland,2020-09-19
+C01134,45,Full-time,27700,Owner,South West,2018-04-17
+C01135,39,Full-time,99000,Mortgage,East of England,2017-05-02
+C01136,33,Full-time,23100,Owner,East of England,2023-03-22
+C01137,32,Full-time,22100,Owner,South West,2024-08-06
+C01138,45,Part-time,29100,Mortgage,East of England,2022-02-12
+C01139,44,Self-employed,21100,Mortgage,Yorkshire and the Humber,2023-09-22
+C01140,61,Full-time,18500,Renting,East of England,2020-09-04
+C01141,24,Part-time,15300,Mortgage,North West,2023-07-21
+C01142,34,Self-employed,88700,Renting,North East,2018-11-17
+C01143,45,Self-employed,38900,Mortgage,South West,2022-03-17
+C01144,41,Self-employed,32200,Living with family,West Midlands,2022-04-25
+C01145,58,Full-time,67700,Owner,East of England,2019-06-19
+C01146,49,Retired,16600,Living with family,South West,2023-05-30
+C01147,44,Full-time,22300,Mortgage,North West,2017-06-18
+C01148,53,Part-time,16700,Mortgage,East Midlands,2022-07-31
+C01149,38,Full-time,22400,Renting,South East,2021-01-10
+C01150,39,Retired,19100,Renting,South East,2019-07-22
+C01151,28,Full-time,21900,Mortgage,West Midlands,2024-08-31
+C01152,33,Self-employed,65600,Living with family,West Midlands,2017-02-04
+C01153,39,Retired,26800,Mortgage,Wales,2023-07-04
+C01154,21,Full-time,32300,Owner,East of England,2021-06-17
+C01155,35,Self-employed,23100,Renting,North West,2023-03-14
+C01156,67,Retired,16300,Renting,Northern Ireland,2021-10-23
+C01157,47,Full-time,28400,Mortgage,South West,2023-06-24
+C01158,40,Unemployed,11500,Mortgage,Yorkshire and the Humber,2024-09-09
+C01159,69,Self-employed,32400,Owner,South West,2017-05-12
+C01160,30,Student,10200,Mortgage,South East,2021-05-20
+C01161,55,Full-time,30100,Living with family,West Midlands,2024-03-02
+C01162,26,Full-time,36500,Renting,North West,2023-10-08
+C01163,22,Full-time,24900,Renting,North West,2017-10-14
+C01164,24,Full-time,17700,Living with family,South West,2021-05-21
+C01165,28,Full-time,24300,Mortgage,South West,2019-04-26
+C01166,34,Full-time,64500,Owner,West Midlands,2023-06-14
+C01167,58,Full-time,42200,Mortgage,North West,2018-08-08
+C01168,25,Retired,20700,Mortgage,North West,2023-05-21
+C01169,50,Full-time,124800,Mortgage,West Midlands,2024-12-24
+C01170,46,Part-time,24900,Mortgage,Northern Ireland,2023-12-06
+C01171,48,Full-time,45700,Renting,Northern Ireland,2021-05-31
+C01172,23,Full-time,46000,Renting,Wales,2020-04-10
+C01173,25,Self-employed,38600,Mortgage,South East,2023-03-15
+C01174,44,Full-time,24300,Mortgage,London,2022-09-04
+C01175,50,Full-time,43100,Mortgage,Northern Ireland,2020-11-08
+C01176,46,Retired,17200,Owner,East Midlands,2018-07-14
+C01177,63,Self-employed,30600,Renting,Northern Ireland,2019-09-20
+C01178,49,Full-time,20000,Renting,South West,2021-05-20
+C01179,25,Self-employed,29300,Renting,North East,2024-07-27
+C01180,34,Full-time,32700,Renting,Yorkshire and the Humber,2018-02-26
+C01181,65,Full-time,76500,Living with family,East of England,2021-03-15
+C01182,33,Full-time,26500,Renting,South East,2019-06-23
+C01183,72,Retired,29400,Owner,South East,2022-10-01
+C01184,41,Full-time,40200,Living with family,Yorkshire and the Humber,2021-06-07
+C01185,28,Full-time,19800,Owner,East Midlands,2024-05-02
+C01186,21,Full-time,30000,Renting,Scotland,2024-04-16
+C01187,44,Full-time,51400,Renting,South East,2022-08-09
+C01188,66,Full-time,49600,Living with family,South West,2024-10-12
+C01189,42,Full-time,59200,Living with family,North West,2024-06-22
+C01190,25,Full-time,37900,Mortgage,Northern Ireland,2024-03-08
+C01191,35,Full-time,21200,Mortgage,Scotland,2019-09-25
+C01192,26,Full-time,27000,Owner,Wales,2019-04-18
+C01193,23,Full-time,21800,Owner,Wales,2020-07-24
+C01194,71,Self-employed,63600,Renting,London,2020-03-27
+C01195,35,Retired,15700,Renting,East of England,2024-06-16
+C01196,72,Self-employed,47800,Mortgage,South West,2020-08-10
+C01197,49,Part-time,9600,Living with family,Wales,2017-08-02
+C01198,30,Unemployed,9000,Renting,East of England,2019-04-18
+C01199,53,Full-time,39900,Renting,Yorkshire and the Humber,2019-10-01
+C01200,32,Part-time,13000,Living with family,West Midlands,2019-04-05
+C01201,71,Full-time,53400,Mortgage,North West,2022-04-13
+C01202,48,Full-time,66100,Renting,London,2022-05-29
+C01203,69,Full-time,69300,Owner,South West,2025-02-24
+C01204,37,Full-time,25200,Renting,South East,2022-05-24
+C01205,42,Full-time,30100,Mortgage,North East,2017-02-22
+C01206,67,Self-employed,28400,Living with family,East Midlands,2025-04-29
+C01207,45,Full-time,40400,Mortgage,South East,2017-06-09
+C01208,45,Unemployed,10400,Renting,Northern Ireland,2024-02-14
+C01209,44,Self-employed,39400,Owner,Wales,2021-01-20
+C01210,66,Self-employed,47600,Mortgage,Wales,2022-02-09
+C01211,30,Full-time,55800,Living with family,Northern Ireland,2021-06-17
+C01212,58,Student,13200,Mortgage,West Midlands,2024-10-04
+C01213,53,Student,11300,Mortgage,Northern Ireland,2021-08-13
+C01214,26,Full-time,40900,Renting,Northern Ireland,2020-01-07
+C01215,34,Unemployed,9000,Living with family,London,2022-07-08
+C01216,27,Full-time,42600,Renting,Yorkshire and the Humber,2025-03-22
+C01217,31,Full-time,23400,Mortgage,South East,2022-08-21
+C01218,49,Part-time,14100,Renting,West Midlands,2019-02-25
+C01219,47,Full-time,34800,Owner,West Midlands,2018-05-26
+C01220,25,Full-time,35200,Renting,London,2018-02-17
+C01221,24,Full-time,10600,Mortgage,West Midlands,2022-11-01
+C01222,52,Full-time,24900,Mortgage,East Midlands,2020-11-06
+C01223,36,Unemployed,9500,Owner,East Midlands,2020-12-29
+C01224,72,Full-time,27800,Renting,London,2018-07-23
+C01225,59,Full-time,50300,Renting,East Midlands,2019-10-16
+C01226,49,Part-time,23500,Mortgage,London,2019-02-09
+C01227,61,Student,9000,Renting,Wales,2020-08-26
+C01228,49,Full-time,29600,Renting,Yorkshire and the Humber,2020-11-27
+C01229,51,Student,12000,Mortgage,North East,2018-08-10
+C01230,57,Self-employed,30900,Renting,North West,2023-02-26
+C01231,31,Unemployed,15300,Renting,East of England,2019-09-24
+C01232,31,Self-employed,35500,Mortgage,London,2025-01-10
+C01233,31,Unemployed,9000,Mortgage,West Midlands,2025-01-24
+C01234,63,Full-time,16900,Renting,Northern Ireland,2018-01-06
+C01235,42,Retired,23100,Mortgage,Northern Ireland,2025-01-17
+C01236,68,Self-employed,53900,Living with family,East of England,2021-11-25
+C01237,35,Full-time,25900,Mortgage,East of England,2023-08-23
+C01238,68,Unemployed,9000,Mortgage,Scotland,2021-04-07
+C01239,68,Full-time,15000,Renting,East Midlands,2021-10-02
+C01240,70,Full-time,61200,Mortgage,Scotland,2023-10-01
+C01241,35,Full-time,14300,Mortgage,North West,2019-06-16
+C01242,64,Full-time,34000,Renting,London,2024-11-19
+C01243,59,Full-time,31200,Mortgage,Scotland,2024-12-03
+C01244,51,Part-time,13600,Living with family,East Midlands,2017-08-29
+C01245,30,Retired,9000,Renting,Northern Ireland,2024-11-08
+C01246,24,Unemployed,10000,Renting,London,2018-10-15
+C01247,56,Full-time,27700,Mortgage,Yorkshire and the Humber,2021-05-23
+C01248,25,Full-time,17900,Mortgage,Yorkshire and the Humber,2023-02-23
+C01249,27,Full-time,49300,Renting,West Midlands,2024-12-16
+C01250,50,Part-time,20700,Mortgage,East of England,2018-08-17
+C01251,34,Self-employed,15800,Mortgage,South East,2023-06-16
+C01252,64,Self-employed,48300,Living with family,South West,2024-08-15
+C01253,24,Full-time,41200,Living with family,Northern Ireland,2024-01-13
+C01254,46,Full-time,19000,Mortgage,South West,2023-09-08
+C01255,62,Self-employed,35800,Mortgage,Yorkshire and the Humber,2024-04-17
+C01256,38,Part-time,17800,Owner,North West,2018-05-15
+C01257,62,Part-time,18700,Renting,North West,2023-06-04
+C01258,38,Self-employed,14400,Mortgage,Northern Ireland,2024-03-25
+C01259,48,Full-time,20200,Renting,South West,2023-01-11
+C01260,46,Retired,21600,Mortgage,Scotland,2022-10-27
+C01261,55,Self-employed,40000,Renting,South East,2024-05-21
+C01262,32,Retired,17500,Owner,East of England,2023-06-14
+C01263,62,Full-time,42900,Owner,North East,2018-05-26
+C01264,40,Full-time,32900,Living with family,East of England,2017-01-01
+C01265,40,Full-time,22000,Owner,Northern Ireland,2022-07-02
+C01266,41,Full-time,55300,Renting,Northern Ireland,2019-05-10
+C01267,27,Part-time,14400,Renting,East Midlands,2023-08-21
+C01268,38,Full-time,34300,Mortgage,Wales,2021-04-13
+C01269,31,Full-time,20100,Mortgage,South West,2024-10-15
+C01270,55,Full-time,35500,Renting,East of England,2024-03-29
+C01271,66,Full-time,61000,Renting,South West,2021-09-16
+C01272,41,Student,9000,Renting,West Midlands,2017-11-14
+C01273,28,Full-time,39400,Mortgage,East Midlands,2017-12-31
+C01274,42,Self-employed,25500,Living with family,Yorkshire and the Humber,2019-06-30
+C01275,27,Self-employed,16800,Renting,North West,2023-08-09
+C01276,27,Full-time,97900,Renting,South East,2023-10-25
+C01277,24,Full-time,54500,Mortgage,Wales,2025-04-25
+C01278,71,Full-time,50400,Mortgage,West Midlands,2018-06-07
+C01279,21,Self-employed,50100,Owner,Northern Ireland,2023-05-14
+C01280,38,Full-time,38400,Renting,North West,2024-12-04
+C01281,32,Full-time,25100,Mortgage,North East,2021-10-19
+C01282,66,Retired,26400,Renting,Yorkshire and the Humber,2020-06-05
+C01283,70,Full-time,47300,Mortgage,Yorkshire and the Humber,2017-02-13
+C01284,64,Full-time,43700,Mortgage,North East,2024-08-04
+C01285,65,Full-time,27400,Mortgage,Wales,2025-04-15
+C01286,54,Self-employed,16300,Owner,East of England,2022-11-15
+C01287,32,Full-time,53100,Living with family,North West,2021-09-28
+C01288,45,Full-time,53600,Renting,South East,2023-01-18
+C01289,39,Full-time,25300,Renting,Yorkshire and the Humber,2023-05-19
+C01290,34,Unemployed,9000,Living with family,North West,2023-12-06
+C01291,24,Full-time,35400,Mortgage,East Midlands,2017-01-22
+C01292,67,Full-time,27400,Mortgage,North East,2017-12-14
+C01293,53,Unemployed,9000,Owner,West Midlands,2024-05-13
+C01294,35,Full-time,26600,Living with family,West Midlands,2023-01-07
+C01295,27,Student,11500,Owner,Yorkshire and the Humber,2025-05-19
+C01296,21,Full-time,44300,Mortgage,South West,2017-06-14
+C01297,46,Full-time,27100,Renting,Wales,2022-05-18
+C01298,38,Full-time,30500,Renting,East Midlands,2018-06-06
+C01299,69,Self-employed,56000,Living with family,South West,2021-05-12
+C01300,28,Student,12000,Mortgage,Wales,2017-02-25
+C01301,36,Full-time,48400,Renting,Yorkshire and the Humber,2017-02-02
+C01302,51,Full-time,29600,Mortgage,Northern Ireland,2018-09-17
+C01303,53,Full-time,25600,Mortgage,East of England,2024-11-11
+C01304,63,Retired,9000,Renting,Northern Ireland,2024-11-11
+C01305,53,Part-time,20900,Owner,London,2021-07-02
+C01306,38,Student,16600,Renting,London,2018-01-08
+C01307,45,Full-time,20600,Mortgage,Yorkshire and the Humber,2020-10-08
+C01308,51,Full-time,29200,Owner,West Midlands,2021-01-29
+C01309,43,Self-employed,37200,Mortgage,Scotland,2020-02-22
+C01310,27,Full-time,21300,Mortgage,South East,2018-04-02
+C01311,63,Full-time,41400,Mortgage,East Midlands,2025-04-25
+C01312,68,Self-employed,32100,Renting,Scotland,2019-05-11
+C01313,45,Full-time,13600,Renting,Scotland,2017-06-18
+C01314,62,Retired,12100,Owner,Scotland,2023-02-17
+C01315,42,Full-time,28500,Renting,London,2018-09-22
+C01316,29,Full-time,32700,Renting,East Midlands,2023-04-15
+C01317,44,Full-time,17500,Living with family,London,2022-08-26
+C01318,31,Part-time,22100,Owner,London,2023-05-09
+C01319,71,Student,9200,Mortgage,South West,2017-11-04
+C01320,49,Self-employed,20700,Mortgage,East of England,2020-01-18
+C01321,32,Full-time,35500,Owner,North West,2022-10-02
+C01322,53,Self-employed,31900,Mortgage,West Midlands,2024-12-11
+C01323,56,Full-time,19600,Mortgage,South West,2024-03-04
+C01324,38,Unemployed,9000,Renting,East of England,2019-10-17
+C01325,55,Full-time,42400,Living with family,South East,2020-08-22
+C01326,66,Retired,15100,Living with family,East Midlands,2020-04-22
+C01327,24,Part-time,10300,Renting,South West,2020-02-20
+C01328,37,Student,36200,Renting,South East,2023-07-18
+C01329,67,Self-employed,23800,Renting,Scotland,2024-02-12
+C01330,56,Full-time,29000,Mortgage,Yorkshire and the Humber,2024-01-24
+C01331,30,Full-time,42400,Owner,South East,2022-05-17
+C01332,52,Full-time,19300,Renting,West Midlands,2024-04-06
+C01333,22,Full-time,37000,Owner,East of England,2021-10-13
+C01334,50,Unemployed,9000,Renting,South East,2023-10-08
+C01335,45,Full-time,44900,Owner,North East,2018-03-12
+C01336,68,Retired,14000,Mortgage,Northern Ireland,2023-02-05
+C01337,38,Part-time,12000,Mortgage,South West,2021-08-29
+C01338,21,Unemployed,9000,Owner,West Midlands,2024-05-08
+C01339,35,Unemployed,12200,Renting,North West,2018-04-06
+C01340,31,Student,9000,Mortgage,South East,2021-01-16
+C01341,23,Part-time,11000,Renting,Yorkshire and the Humber,2024-08-14
+C01342,30,Unemployed,11400,Mortgage,West Midlands,2018-03-02
+C01343,52,Part-time,22200,Owner,Wales,2018-09-01
+C01344,30,Full-time,22900,Renting,South East,2022-05-14
+C01345,28,Part-time,30400,Owner,South West,2018-06-07
+C01346,70,Full-time,24300,Renting,Scotland,2021-08-23
+C01347,71,Part-time,31500,Renting,North East,2023-01-16
+C01348,52,Full-time,46400,Renting,North East,2021-09-24
+C01349,57,Self-employed,42200,Owner,London,2021-01-21
+C01350,34,Student,9000,Renting,West Midlands,2018-07-25
+C01351,50,Full-time,47200,Renting,Northern Ireland,2017-08-17
+C01352,29,Full-time,37000,Renting,Yorkshire and the Humber,2024-10-22
+C01353,44,Full-time,15000,Mortgage,South West,2023-08-30
+C01354,22,Full-time,21500,Owner,South West,2021-09-02
+C01355,69,Full-time,65400,Renting,North West,2020-05-11
+C01356,47,Self-employed,27400,Owner,South West,2018-04-01
+C01357,24,Retired,18600,Renting,North West,2024-08-16
+C01358,56,Self-employed,20000,Mortgage,Yorkshire and the Humber,2019-07-21
+C01359,31,Full-time,18700,Living with family,East of England,2025-05-02
+C01360,46,Part-time,14300,Renting,Scotland,2023-04-10
+C01361,25,Retired,18000,Renting,South West,2021-04-08
+C01362,24,Self-employed,35700,Owner,East Midlands,2017-11-15
+C01363,59,Self-employed,26200,Owner,South East,2018-03-13
+C01364,34,Part-time,24800,Renting,London,2024-02-28
+C01365,36,Full-time,39200,Owner,South East,2020-07-12
+C01366,40,Full-time,26600,Mortgage,East Midlands,2019-03-10
+C01367,69,Full-time,27300,Renting,Yorkshire and the Humber,2020-09-19
+C01368,68,Full-time,31200,Owner,North West,2021-04-15
+C01369,58,Retired,21700,Renting,East of England,2025-01-21
+C01370,34,Self-employed,51900,Owner,North East,2022-08-17
+C01371,67,Part-time,20100,Mortgage,East Midlands,2018-06-22
+C01372,39,Full-time,50200,Living with family,Yorkshire and the Humber,2024-08-29
+C01373,36,Full-time,34000,Owner,North West,2024-01-16
+C01374,27,Self-employed,100100,Renting,North West,2017-12-24
+C01375,27,Full-time,21600,Owner,East Midlands,2023-06-20
+C01376,43,Full-time,10500,Mortgage,West Midlands,2022-04-23
+C01377,69,Retired,21300,Owner,North West,2023-05-19
+C01378,23,Full-time,23500,Renting,South West,2024-08-19
+C01379,49,Full-time,22800,Mortgage,Wales,2019-12-13
+C01380,23,Part-time,28600,Mortgage,London,2023-04-17
+C01381,30,Retired,15400,Mortgage,East of England,2017-10-26
+C01382,45,Retired,22700,Mortgage,North West,2023-01-01
+C01383,27,Full-time,21900,Mortgage,North West,2023-10-12
+C01384,34,Self-employed,30200,Owner,North West,2018-09-30
+C01385,30,Part-time,16100,Renting,London,2021-04-07
+C01386,72,Full-time,28000,Owner,Wales,2017-04-04
+C01387,48,Full-time,34800,Owner,South East,2021-07-18
+C01388,40,Retired,17400,Mortgage,South West,2019-11-29
+C01389,24,Full-time,49700,Renting,East of England,2018-11-05
+C01390,43,Unemployed,9000,Renting,Yorkshire and the Humber,2024-10-24
+C01391,43,Unemployed,10500,Renting,East of England,2023-09-12
+C01392,25,Self-employed,33300,Renting,Northern Ireland,2025-03-27
+C01393,68,Self-employed,60500,Mortgage,Yorkshire and the Humber,2024-07-23
+C01394,37,Full-time,41600,Mortgage,South East,2023-06-28
+C01395,23,Full-time,58700,Renting,Scotland,2018-11-12
+C01396,45,Full-time,23500,Renting,East Midlands,2017-02-28
+C01397,44,Full-time,57300,Renting,North West,2024-11-04
+C01398,62,Student,9000,Renting,North East,2021-10-11
+C01399,69,Full-time,56900,Mortgage,Scotland,2023-03-15
+C01400,31,Full-time,17200,Renting,Wales,2021-11-27
+C01401,39,Self-employed,38200,Renting,Scotland,2022-08-24
+C01402,72,Full-time,23400,Mortgage,North East,2022-02-06
+C01403,45,Full-time,17700,Mortgage,Northern Ireland,2024-03-26
+C01404,71,Self-employed,16900,Mortgage,West Midlands,2020-03-07
+C01405,63,Full-time,28400,Living with family,London,2021-08-26
+C01406,21,Full-time,32800,Mortgage,Scotland,2018-11-30
+C01407,48,Full-time,59400,Renting,Yorkshire and the Humber,2023-06-25
+C01408,29,Unemployed,9000,Mortgage,North East,2020-07-27
+C01409,31,Full-time,31300,Renting,West Midlands,2024-01-14
+C01410,56,Full-time,26600,Owner,Wales,2017-02-17
+C01411,70,Part-time,13100,Owner,Wales,2022-02-02
+C01412,61,Self-employed,15500,Mortgage,North East,2019-03-05
+C01413,36,Self-employed,45400,Mortgage,West Midlands,2017-07-31
+C01414,26,Unemployed,10200,Renting,South East,2018-02-28
+C01415,50,Unemployed,9000,Mortgage,South East,2019-01-10
+C01416,25,Full-time,16000,Mortgage,London,2022-07-05
+C01417,47,Full-time,39100,Mortgage,South West,2022-01-21
+C01418,32,Full-time,77400,Renting,South East,2017-05-09
+C01419,42,Student,9000,Renting,North East,2018-10-11
+C01420,68,Full-time,14800,Renting,North East,2022-10-23
+C01421,69,Full-time,22400,Mortgage,Northern Ireland,2025-02-28
+C01422,29,Full-time,22900,Mortgage,Wales,2023-03-09
+C01423,39,Full-time,47300,Living with family,West Midlands,2019-03-02
+C01424,32,Full-time,79800,Living with family,Scotland,2018-02-26
+C01425,71,Self-employed,15300,Living with family,Yorkshire and the Humber,2022-06-22
+C01426,49,Full-time,87400,Renting,Yorkshire and the Humber,2023-10-24
+C01427,48,Full-time,10200,Renting,South West,2022-01-15
+C01428,23,Student,9000,Renting,North East,2024-03-27
+C01429,43,Full-time,29000,Mortgage,Wales,2019-06-01
+C01430,44,Full-time,39600,Mortgage,Northern Ireland,2017-02-14
+C01431,42,Full-time,33500,Mortgage,Yorkshire and the Humber,2017-09-29
+C01432,39,Part-time,19000,Mortgage,Wales,2023-10-26
+C01433,25,Part-time,26500,Mortgage,East of England,2020-08-04
+C01434,33,Full-time,30800,Mortgage,South East,2018-05-04
+C01435,49,Full-time,25000,Renting,London,2020-03-13
+C01436,62,Self-employed,32900,Mortgage,Yorkshire and the Humber,2018-06-21
+C01437,23,Unemployed,9000,Owner,Northern Ireland,2021-08-28
+C01438,40,Full-time,43000,Renting,North West,2020-07-06
+C01439,60,Full-time,30600,Living with family,Scotland,2021-03-12
+C01440,27,Full-time,19800,Renting,East of England,2021-11-20
+C01441,31,Full-time,77900,Renting,London,2023-01-11
+C01442,65,Retired,9000,Owner,South East,2020-05-31
+C01443,37,Full-time,49300,Mortgage,South West,2018-11-29
+C01444,58,Full-time,57200,Mortgage,North East,2018-05-17
+C01445,54,Full-time,30000,Mortgage,North West,2025-03-13
+C01446,35,Full-time,63200,Mortgage,Wales,2019-09-20
+C01447,62,Self-employed,24200,Living with family,East of England,2017-09-04
+C01448,21,Self-employed,29800,Mortgage,East of England,2020-10-26
+C01449,58,Self-employed,31500,Living with family,North West,2024-12-12
+C01450,62,Full-time,32300,Mortgage,Yorkshire and the Humber,2021-01-29
+C01451,49,Retired,19500,Mortgage,Yorkshire and the Humber,2020-02-13
+C01452,31,Self-employed,70700,Owner,South East,2022-03-04
+C01453,68,Full-time,15500,Mortgage,Wales,2022-05-05
+C01454,54,Full-time,17600,Owner,Yorkshire and the Humber,2022-08-19
+C01455,53,Full-time,28900,Owner,Northern Ireland,2021-04-16
+C01456,48,Full-time,23200,Mortgage,North West,2023-10-25
+C01457,54,Full-time,46000,Living with family,South East,2019-06-19
+C01458,24,Unemployed,9000,Renting,East of England,2020-02-03
+C01459,60,Self-employed,27500,Mortgage,West Midlands,2024-10-04
+C01460,52,Full-time,43500,Mortgage,West Midlands,2023-09-09
+C01461,67,Full-time,44500,Renting,East of England,2024-09-18
+C01462,31,Full-time,20600,Living with family,London,2018-08-04
+C01463,63,Full-time,26500,Mortgage,South West,2017-11-12
+C01464,64,Self-employed,17300,Mortgage,North West,2017-01-05
+C01465,36,Full-time,37700,Mortgage,South West,2022-08-23
+C01466,69,Full-time,19800,Renting,North West,2022-01-28
+C01467,68,Full-time,34400,Mortgage,London,2022-02-23
+C01468,43,Full-time,23800,Renting,North West,2023-09-07
+C01469,28,Full-time,32300,Owner,East of England,2021-08-08
+C01470,63,Student,9000,Renting,Yorkshire and the Humber,2024-10-21
+C01471,44,Full-time,27900,Mortgage,Wales,2024-01-12
+C01472,55,Unemployed,9000,Renting,Wales,2019-12-23
+C01473,43,Retired,16100,Living with family,East of England,2020-06-20
+C01474,23,Part-time,47600,Owner,Scotland,2022-02-07
+C01475,71,Self-employed,30900,Mortgage,North East,2018-09-08
+C01476,39,Part-time,22300,Mortgage,London,2020-04-22
+C01477,50,Full-time,20500,Owner,London,2020-06-06
+C01478,48,Full-time,48200,Living with family,South West,2023-04-16
+C01479,26,Self-employed,11000,Mortgage,West Midlands,2017-11-27
+C01480,35,Full-time,48400,Renting,Yorkshire and the Humber,2021-05-02
+C01481,46,Student,9000,Mortgage,South West,2020-06-26
+C01482,57,Full-time,22300,Mortgage,South East,2020-06-03
+C01483,40,Part-time,23100,Mortgage,South East,2021-11-25
+C01484,29,Full-time,41900,Renting,North West,2021-01-04
+C01485,43,Full-time,27900,Owner,London,2023-04-09
+C01486,70,Full-time,51800,Mortgage,Scotland,2019-09-21
+C01487,53,Full-time,78800,Renting,Yorkshire and the Humber,2017-08-08
+C01488,29,Full-time,53000,Owner,West Midlands,2017-08-13
+C01489,62,Full-time,46700,Renting,East Midlands,2024-09-29
+C01490,24,Full-time,35400,Renting,East of England,2024-11-13
+C01491,54,Full-time,44800,Mortgage,Wales,2024-07-30
+C01492,30,Full-time,36500,Owner,South East,2023-10-10
+C01493,54,Full-time,20100,Renting,Yorkshire and the Humber,2021-12-23
+C01494,24,Unemployed,9000,Mortgage,North East,2019-08-21
+C01495,37,Retired,50300,Renting,South West,2021-11-06
+C01496,61,Full-time,20600,Renting,North West,2019-04-01
+C01497,51,Full-time,30500,Mortgage,South East,2024-10-28
+C01498,50,Full-time,29200,Mortgage,Yorkshire and the Humber,2023-05-01
+C01499,21,Part-time,23100,Living with family,South West,2020-12-23
+C01500,50,Retired,18000,Owner,North East,2022-08-13
+C01501,34,Full-time,40300,Owner,South West,2024-05-10
+C01502,43,Part-time,20400,Renting,West Midlands,2018-07-28
+C01503,71,Self-employed,24100,Living with family,North West,2024-03-27
+C01504,45,Student,10300,Renting,Wales,2022-09-08
+C01505,54,Full-time,44900,Renting,Scotland,2023-07-23
+C01506,46,Full-time,16700,Mortgage,North West,2024-08-14
+C01507,41,Self-employed,39200,Living with family,Northern Ireland,2018-12-14
+C01508,45,Self-employed,29000,Renting,London,2018-04-14
+C01509,68,Full-time,52000,Renting,East Midlands,2018-12-14
+C01510,27,Self-employed,33300,Mortgage,Wales,2021-11-28
+C01511,39,Full-time,43100,Renting,South East,2019-02-27
+C01512,58,Full-time,45700,Mortgage,Northern Ireland,2024-08-26
+C01513,67,Part-time,18300,Renting,North East,2022-04-25
+C01514,43,Full-time,46900,Renting,Scotland,2017-10-18
+C01515,26,Full-time,31500,Mortgage,Scotland,2017-07-30
+C01516,55,Full-time,47900,Renting,South West,2017-10-06
+C01517,39,Full-time,46100,Living with family,West Midlands,2022-08-11
+C01518,46,Part-time,25800,Renting,Wales,2019-12-14
+C01519,22,Full-time,28700,Living with family,South West,2017-09-01
+C01520,34,Full-time,87300,Mortgage,Scotland,2017-10-26
+C01521,60,Self-employed,37700,Owner,North West,2023-03-09
+C01522,29,Full-time,31500,Mortgage,East of England,2020-05-27
+C01523,22,Unemployed,9000,Mortgage,Northern Ireland,2024-09-01
+C01524,22,Part-time,24200,Mortgage,South East,2018-07-19
+C01525,49,Full-time,78200,Mortgage,Yorkshire and the Humber,2020-11-06
+C01526,24,Full-time,23600,Renting,Scotland,2023-01-06
+C01527,23,Student,9000,Owner,Scotland,2020-12-03
+C01528,62,Unemployed,9000,Renting,West Midlands,2017-11-09
+C01529,55,Full-time,72500,Living with family,North West,2019-06-22
+C01530,66,Full-time,24700,Renting,North East,2019-09-28
+C01531,38,Full-time,32100,Mortgage,Northern Ireland,2021-08-10
+C01532,60,Full-time,53700,Mortgage,East of England,2023-03-15
+C01533,28,Full-time,41200,Living with family,North West,2024-10-31
+C01534,62,Self-employed,44200,Renting,South East,2020-05-15
+C01535,24,Full-time,36700,Renting,North West,2021-04-25
+C01536,23,Full-time,23600,Renting,West Midlands,2024-05-29
+C01537,23,Full-time,27500,Renting,West Midlands,2020-10-09
+C01538,72,Self-employed,49100,Renting,Northern Ireland,2025-03-06
+C01539,69,Full-time,18900,Renting,West Midlands,2024-08-08
+C01540,55,Full-time,35300,Mortgage,Yorkshire and the Humber,2018-10-28
+C01541,50,Self-employed,20300,Mortgage,London,2021-06-05
+C01542,60,Full-time,24400,Renting,London,2023-10-27
+C01543,28,Full-time,66100,Renting,North West,2021-12-23
+C01544,22,Full-time,14500,Mortgage,East of England,2023-03-30
+C01545,47,Full-time,49500,Renting,South East,2020-07-10
+C01546,49,Full-time,41200,Renting,East of England,2018-06-06
+C01547,61,Full-time,71300,Mortgage,London,2024-05-05
+C01548,32,Self-employed,60100,Owner,East of England,2025-01-17
+C01549,24,Student,16700,Owner,East Midlands,2019-08-20
+C01550,27,Full-time,28400,Mortgage,Scotland,2020-08-27
+C01551,44,Retired,21600,Mortgage,South West,2020-03-05
+C01552,22,Full-time,43300,Mortgage,East Midlands,2024-04-24
+C01553,51,Unemployed,9000,Owner,London,2023-08-19
+C01554,27,Part-time,30200,Renting,Scotland,2022-09-13
+C01555,66,Full-time,47800,Mortgage,Wales,2023-06-11
+C01556,56,Self-employed,32100,Renting,Scotland,2017-07-30
+C01557,51,Part-time,19000,Mortgage,West Midlands,2023-06-15
+C01558,36,Full-time,22900,Living with family,East of England,2024-10-09
+C01559,49,Self-employed,49100,Mortgage,South East,2022-09-03
+C01560,44,Part-time,21600,Mortgage,South West,2023-05-22
+C01561,55,Full-time,42900,Renting,East Midlands,2020-10-31
+C01562,28,Full-time,36400,Renting,North West,2019-01-07
+C01563,21,Full-time,23700,Renting,Northern Ireland,2022-04-09
+C01564,27,Full-time,16500,Renting,South West,2017-10-27
+C01565,53,Retired,15400,Renting,West Midlands,2024-12-26
+C01566,28,Full-time,45200,Renting,Northern Ireland,2018-03-18
+C01567,23,Full-time,73200,Renting,West Midlands,2021-11-20
+C01568,69,Full-time,21900,Renting,South East,2022-09-18
+C01569,30,Unemployed,9000,Renting,East Midlands,2021-04-03
+C01570,49,Full-time,39300,Renting,West Midlands,2019-08-10
+C01571,52,Full-time,50200,Renting,West Midlands,2021-10-14
+C01572,41,Full-time,28800,Renting,South East,2020-07-11
+C01573,43,Full-time,20700,Mortgage,West Midlands,2018-11-25
+C01574,37,Student,10800,Mortgage,South West,2022-09-15
+C01575,22,Part-time,19300,Mortgage,East Midlands,2017-04-16
+C01576,34,Full-time,56600,Mortgage,North West,2018-06-01
+C01577,39,Unemployed,9000,Owner,Northern Ireland,2020-02-15
+C01578,63,Full-time,27400,Renting,South East,2025-02-27
+C01579,41,Full-time,24600,Renting,South East,2024-07-15
+C01580,66,Self-employed,31600,Renting,London,2024-01-09
+C01581,61,Part-time,11600,Renting,Wales,2019-06-21
+C01582,33,Full-time,39900,Mortgage,North East,2017-12-30
+C01583,67,Self-employed,32800,Owner,Northern Ireland,2021-09-09
+C01584,37,Part-time,21200,Mortgage,Wales,2022-12-13
+C01585,32,Retired,24000,Renting,East Midlands,2023-09-15
+C01586,55,Full-time,20800,Owner,East Midlands,2022-03-19
+C01587,63,Full-time,51900,Renting,North West,2022-06-05
+C01588,59,Full-time,23200,Mortgage,London,2021-08-03
+C01589,56,Self-employed,23700,Mortgage,Yorkshire and the Humber,2021-12-16
+C01590,46,Full-time,15900,Mortgage,London,2024-02-20
+C01591,40,Full-time,35200,Owner,Scotland,2023-11-18
+C01592,42,Full-time,57500,Owner,South East,2021-04-03
+C01593,70,Self-employed,34900,Mortgage,North East,2021-01-23
+C01594,33,Student,14300,Renting,South West,2020-04-03
+C01595,44,Full-time,13600,Living with family,London,2017-05-28
+C01596,69,Unemployed,9000,Mortgage,West Midlands,2018-10-05
+C01597,40,Full-time,42900,Owner,South East,2025-05-30
+C01598,71,Full-time,20300,Renting,South East,2017-12-14
+C01599,25,Full-time,55800,Owner,North East,2025-04-30
+C01600,59,Unemployed,9000,Mortgage,West Midlands,2023-10-17
+C01601,71,Full-time,31300,Mortgage,South East,2019-04-11
+C01602,37,Student,10200,Mortgage,Yorkshire and the Humber,2019-06-30
+C01603,56,Full-time,17700,Mortgage,London,2021-04-16
+C01604,52,Self-employed,41900,Renting,Yorkshire and the Humber,2017-04-12
+C01605,70,Full-time,24600,Renting,South West,2020-09-23
+C01606,72,Part-time,9000,Mortgage,Scotland,2022-06-30
+C01607,36,Full-time,19500,Renting,East of England,2023-05-10
+C01608,24,Self-employed,23500,Mortgage,London,2018-09-09
+C01609,41,Self-employed,56100,Mortgage,North East,2019-05-07
+C01610,71,Full-time,30900,Mortgage,Northern Ireland,2022-03-05
+C01611,51,Full-time,39700,Renting,North East,2018-10-26
+C01612,68,Full-time,30700,Renting,Northern Ireland,2018-07-27
+C01613,56,Full-time,46400,Mortgage,Scotland,2021-03-03
+C01614,62,Full-time,18500,Renting,East Midlands,2025-01-05
+C01615,54,Part-time,18100,Mortgage,Northern Ireland,2025-05-17
+C01616,29,Full-time,42500,Mortgage,South West,2019-01-05
+C01617,51,Full-time,52900,Mortgage,South East,2024-10-13
+C01618,55,Full-time,13500,Renting,East Midlands,2017-10-01
+C01619,61,Part-time,10500,Living with family,West Midlands,2020-01-30
+C01620,48,Part-time,12500,Mortgage,North East,2019-11-10
+C01621,55,Part-time,10600,Owner,West Midlands,2019-06-06
+C01622,32,Full-time,41400,Mortgage,Scotland,2023-08-23
+C01623,38,Student,15000,Living with family,South West,2019-05-08
+C01624,21,Self-employed,40800,Owner,East Midlands,2017-01-02
+C01625,25,Unemployed,9000,Mortgage,North West,2024-06-16
+C01626,41,Full-time,40400,Mortgage,Northern Ireland,2021-04-29
+C01627,51,Full-time,45500,Owner,East of England,2023-10-16
+C01628,31,Unemployed,18900,Renting,North West,2023-04-15
+C01629,52,Self-employed,24900,Living with family,East Midlands,2024-04-24
+C01630,32,Full-time,25500,Renting,Yorkshire and the Humber,2025-03-03
+C01631,34,Part-time,12700,Living with family,East of England,2017-02-13
+C01632,49,Full-time,17500,Mortgage,West Midlands,2021-02-19
+C01633,53,Unemployed,9000,Mortgage,Yorkshire and the Humber,2022-05-15
+C01634,23,Student,11600,Owner,London,2023-06-02
+C01635,66,Unemployed,9000,Renting,North East,2025-06-02
+C01636,72,Full-time,23900,Renting,Northern Ireland,2024-11-30
+C01637,32,Retired,11400,Renting,North West,2017-08-18
+C01638,61,Self-employed,11300,Mortgage,Wales,2019-03-07
+C01639,60,Self-employed,20900,Living with family,South West,2024-12-15
+C01640,58,Self-employed,27900,Renting,Wales,2021-09-02
+C01641,63,Full-time,11500,Owner,South East,2019-12-29
+C01642,32,Full-time,25000,Mortgage,Wales,2018-12-10
+C01643,68,Retired,30500,Renting,East Midlands,2018-04-28
+C01644,50,Part-time,26400,Mortgage,South East,2018-04-22
+C01645,32,Self-employed,17100,Living with family,London,2018-11-25
+C01646,34,Part-time,14500,Living with family,Wales,2020-06-14
+C01647,62,Unemployed,10100,Mortgage,South West,2020-03-21
+C01648,38,Full-time,25800,Mortgage,South West,2019-03-28
+C01649,39,Full-time,29400,Mortgage,East Midlands,2021-01-29
+C01650,70,Part-time,16700,Renting,Scotland,2017-05-31
+C01651,45,Full-time,26800,Renting,East of England,2020-03-28
+C01652,42,Self-employed,31500,Renting,North East,2018-01-07
+C01653,70,Full-time,23100,Living with family,Wales,2022-10-19
+C01654,61,Full-time,15800,Mortgage,Wales,2021-03-28
+C01655,58,Unemployed,9000,Mortgage,South West,2017-02-02
+C01656,47,Full-time,9000,Mortgage,West Midlands,2021-01-06
+C01657,31,Full-time,48100,Renting,Northern Ireland,2021-11-17
+C01658,46,Full-time,15200,Renting,Wales,2022-05-31
+C01659,46,Full-time,31300,Renting,Yorkshire and the Humber,2023-06-24
+C01660,58,Full-time,35000,Living with family,North East,2024-10-28
+C01661,33,Student,9900,Renting,South East,2017-08-09
+C01662,40,Self-employed,20300,Mortgage,London,2022-03-02
+C01663,63,Full-time,47300,Owner,East of England,2019-08-26
+C01664,48,Full-time,16600,Renting,London,2021-03-13
+C01665,51,Full-time,15600,Mortgage,North West,2019-05-21
+C01666,63,Full-time,29900,Living with family,South West,2021-05-07
+C01667,41,Self-employed,42200,Mortgage,East Midlands,2017-10-21
+C01668,52,Part-time,26700,Mortgage,East Midlands,2021-01-23
+C01669,53,Retired,26200,Living with family,East of England,2024-03-29
+C01670,29,Full-time,18700,Owner,Wales,2021-04-23
+C01671,32,Full-time,23600,Renting,West Midlands,2017-05-23
+C01672,47,Full-time,26300,Owner,East Midlands,2017-12-05
+C01673,64,Self-employed,37900,Renting,East Midlands,2018-10-21
+C01674,29,Part-time,15800,Mortgage,Yorkshire and the Humber,2024-07-08
+C01675,48,Self-employed,25200,Renting,North West,2023-10-09
+C01676,53,Full-time,30100,Renting,South East,2021-02-03
+C01677,71,Full-time,24300,Renting,South West,2017-11-24
+C01678,21,Full-time,70200,Mortgage,Northern Ireland,2023-11-23
+C01679,50,Full-time,30100,Renting,East Midlands,2022-03-01
+C01680,24,Retired,22500,Mortgage,London,2020-04-28
+C01681,55,Full-time,23600,Mortgage,Wales,2020-05-04
+C01682,23,Part-time,16600,Renting,South West,2019-10-16
+C01683,26,Full-time,22100,Mortgage,East Midlands,2020-01-31
+C01684,50,Self-employed,10000,Renting,North East,2025-03-21
+C01685,57,Full-time,18400,Owner,Wales,2025-02-12
+C01686,72,Retired,26000,Owner,West Midlands,2025-05-17
+C01687,67,Part-time,17500,Mortgage,West Midlands,2019-12-05
+C01688,60,Full-time,44500,Renting,Scotland,2021-03-13
+C01689,51,Full-time,49300,Renting,West Midlands,2019-01-31
+C01690,53,Self-employed,75900,Renting,London,2020-01-22
+C01691,47,Full-time,58500,Mortgage,Scotland,2022-03-10
+C01692,71,Student,9000,Owner,East of England,2020-08-22
+C01693,25,Part-time,29200,Mortgage,Wales,2021-09-20
+C01694,59,Full-time,9100,Owner,East Midlands,2020-10-27
+C01695,43,Retired,18600,Owner,West Midlands,2021-05-17
+C01696,46,Full-time,39100,Mortgage,Northern Ireland,2019-05-01
+C01697,54,Full-time,24500,Renting,South West,2017-05-02
+C01698,60,Part-time,23200,Mortgage,West Midlands,2017-04-06
+C01699,56,Self-employed,56800,Renting,Scotland,2021-03-31
+C01700,28,Full-time,33100,Owner,Yorkshire and the Humber,2025-03-28
+C01701,56,Full-time,43300,Renting,East Midlands,2020-08-01
+C01702,61,Full-time,41700,Renting,East of England,2021-05-26
+C01703,46,Full-time,26400,Mortgage,Yorkshire and the Humber,2018-12-29
+C01704,39,Full-time,90800,Renting,South East,2024-08-31
+C01705,45,Part-time,16700,Mortgage,Scotland,2017-04-29
+C01706,35,Full-time,41300,Living with family,Scotland,2020-08-24
+C01707,36,Full-time,42100,Living with family,Northern Ireland,2017-04-04
+C01708,59,Retired,24300,Renting,North West,2018-10-24
+C01709,44,Self-employed,21200,Renting,East Midlands,2019-03-30
+C01710,29,Full-time,45500,Mortgage,Wales,2019-10-01
+C01711,59,Full-time,24300,Mortgage,South East,2024-03-12
+C01712,72,Part-time,11400,Living with family,Northern Ireland,2017-01-29
+C01713,23,Self-employed,26700,Mortgage,South East,2021-04-28
+C01714,71,Full-time,16100,Owner,Wales,2023-10-23
+C01715,55,Self-employed,23500,Owner,Northern Ireland,2021-06-20
+C01716,70,Full-time,10600,Renting,Yorkshire and the Humber,2021-12-08
+C01717,71,Full-time,21400,Renting,South East,2025-06-14
+C01718,67,Full-time,28000,Living with family,East of England,2022-05-31
+C01719,37,Full-time,34900,Living with family,East of England,2022-07-07
+C01720,69,Full-time,23300,Renting,West Midlands,2024-11-05
+C01721,57,Full-time,31500,Living with family,East Midlands,2023-04-28
+C01722,66,Full-time,37700,Mortgage,South West,2020-04-22
+C01723,68,Self-employed,14900,Renting,Wales,2019-11-20
+C01724,35,Full-time,22500,Renting,East Midlands,2019-11-29
+C01725,67,Full-time,56000,Mortgage,East Midlands,2018-11-29
+C01726,62,Full-time,46100,Mortgage,Wales,2022-06-11
+C01727,31,Retired,18100,Mortgage,South East,2024-07-02
+C01728,42,Full-time,23700,Renting,South East,2025-03-05
+C01729,62,Full-time,30900,Renting,Northern Ireland,2017-02-19
+C01730,71,Self-employed,27800,Renting,North East,2020-09-11
+C01731,25,Full-time,32000,Renting,Scotland,2022-01-04
+C01732,54,Full-time,15000,Renting,East of England,2024-04-19
+C01733,35,Self-employed,29900,Renting,West Midlands,2023-03-11
+C01734,26,Self-employed,25600,Mortgage,North West,2023-07-09
+C01735,50,Full-time,39500,Mortgage,South East,2021-12-16
+C01736,51,Full-time,32300,Mortgage,London,2023-05-21
+C01737,58,Full-time,27400,Renting,Scotland,2024-02-14
+C01738,69,Full-time,36200,Owner,North West,2022-09-09
+C01739,53,Full-time,36100,Renting,West Midlands,2020-10-29
+C01740,64,Part-time,14300,Living with family,North West,2019-01-17
+C01741,21,Full-time,61900,Owner,Yorkshire and the Humber,2017-09-26
+C01742,64,Full-time,55900,Renting,South West,2023-01-16
+C01743,33,Self-employed,40100,Mortgage,North East,2020-08-03
+C01744,51,Full-time,20900,Renting,East Midlands,2018-09-26
+C01745,31,Full-time,28100,Owner,South West,2024-06-06
+C01746,41,Student,25600,Mortgage,North West,2019-12-13
+C01747,40,Full-time,17900,Renting,North West,2020-07-15
+C01748,40,Full-time,26900,Renting,London,2021-07-14
+C01749,47,Full-time,37800,Renting,East Midlands,2020-04-22
+C01750,22,Full-time,43300,Renting,East of England,2019-03-28
+C01751,60,Full-time,23100,Mortgage,Scotland,2025-02-02
+C01752,51,Student,11500,Living with family,Yorkshire and the Humber,2023-07-29
+C01753,24,Full-time,36000,Mortgage,South East,2020-03-10
+C01754,51,Full-time,41200,Renting,South West,2021-08-22
+C01755,30,Part-time,21200,Mortgage,Scotland,2020-09-04
+C01756,55,Self-employed,20900,Mortgage,South West,2017-03-31
+C01757,70,Self-employed,80300,Renting,North West,2021-01-19
+C01758,68,Retired,11800,Mortgage,East of England,2020-09-26
+C01759,64,Student,9000,Living with family,South East,2018-07-29
+C01760,62,Full-time,26500,Owner,London,2022-12-05
+C01761,53,Full-time,23200,Mortgage,Wales,2020-09-29
+C01762,25,Self-employed,49200,Renting,Scotland,2017-12-26
+C01763,50,Part-time,26700,Mortgage,Northern Ireland,2022-01-23
+C01764,30,Part-time,14300,Renting,London,2021-11-07
+C01765,46,Part-time,17200,Mortgage,East Midlands,2024-07-25
+C01766,55,Full-time,54000,Renting,Northern Ireland,2020-12-23
+C01767,57,Full-time,40400,Mortgage,North East,2017-04-18
+C01768,59,Unemployed,9000,Renting,Wales,2019-08-01
+C01769,34,Full-time,43800,Owner,Yorkshire and the Humber,2021-12-02
+C01770,33,Full-time,18900,Owner,North East,2018-12-19
+C01771,58,Self-employed,17500,Renting,East Midlands,2025-05-29
+C01772,47,Full-time,26800,Owner,London,2022-02-15
+C01773,21,Full-time,9000,Owner,West Midlands,2021-01-16
+C01774,25,Full-time,45500,Living with family,Wales,2017-12-12
+C01775,62,Retired,25800,Owner,South West,2022-10-26
+C01776,29,Self-employed,38500,Renting,Wales,2025-04-19
+C01777,39,Full-time,28700,Owner,South West,2022-10-26
+C01778,68,Self-employed,38100,Living with family,London,2018-10-28
+C01779,52,Full-time,27500,Renting,East Midlands,2023-12-23
+C01780,22,Self-employed,9600,Owner,Yorkshire and the Humber,2018-08-15
+C01781,23,Full-time,64300,Owner,London,2018-02-15
+C01782,43,Unemployed,9000,Living with family,North West,2023-01-08
+C01783,29,Retired,15500,Mortgage,Wales,2020-08-15
+C01784,55,Full-time,42200,Mortgage,Scotland,2025-05-25
+C01785,33,Full-time,32900,Owner,South East,2024-05-24
+C01786,68,Full-time,16100,Owner,West Midlands,2019-07-16
+C01787,32,Self-employed,18200,Mortgage,North East,2023-08-17
+C01788,54,Part-time,11400,Renting,Northern Ireland,2023-07-02
+C01789,23,Self-employed,58100,Renting,London,2019-01-17
+C01790,30,Part-time,26100,Mortgage,Scotland,2017-02-17
+C01791,51,Full-time,22400,Renting,Yorkshire and the Humber,2023-06-23
+C01792,49,Student,9000,Mortgage,West Midlands,2025-05-10
+C01793,62,Self-employed,50800,Living with family,East Midlands,2019-11-12
+C01794,72,Retired,27400,Owner,North East,2020-11-03
+C01795,37,Full-time,23200,Living with family,South East,2018-06-02
+C01796,35,Student,12400,Renting,East Midlands,2018-06-02
+C01797,40,Full-time,61200,Living with family,South West,2022-08-30
+C01798,46,Retired,34200,Owner,East of England,2024-08-19
+C01799,70,Full-time,41000,Renting,Scotland,2018-09-14
+C01800,54,Full-time,44600,Mortgage,South West,2022-12-15
+C01801,44,Full-time,45400,Renting,Northern Ireland,2019-07-16
+C01802,30,Full-time,57100,Mortgage,Yorkshire and the Humber,2017-07-20
+C01803,39,Full-time,31900,Mortgage,South West,2020-08-11
+C01804,67,Unemployed,9000,Living with family,Scotland,2023-11-17
+C01805,25,Full-time,28600,Renting,Yorkshire and the Humber,2019-09-21
+C01806,71,Full-time,26600,Mortgage,South East,2020-12-06
+C01807,35,Student,9000,Renting,Wales,2017-02-14
+C01808,28,Full-time,33600,Renting,Wales,2019-08-10
+C01809,49,Full-time,29800,Living with family,East Midlands,2025-01-28
+C01810,38,Unemployed,9000,Mortgage,Northern Ireland,2018-11-21
+C01811,65,Retired,18300,Renting,Northern Ireland,2017-12-29
+C01812,59,Student,13500,Renting,Northern Ireland,2022-07-19
+C01813,48,Full-time,68300,Mortgage,Northern Ireland,2025-02-13
+C01814,38,Unemployed,9100,Renting,East Midlands,2019-10-27
+C01815,26,Full-time,42700,Renting,Scotland,2019-06-26
+C01816,48,Part-time,26800,Renting,Scotland,2021-03-20
+C01817,54,Retired,21300,Owner,South East,2024-03-17
+C01818,57,Full-time,38400,Renting,Northern Ireland,2021-06-01
+C01819,68,Full-time,38000,Mortgage,London,2022-11-12
+C01820,46,Retired,29000,Renting,East of England,2017-04-16
+C01821,57,Full-time,36000,Mortgage,London,2021-08-16
+C01822,67,Full-time,49600,Renting,East of England,2020-12-14
+C01823,38,Full-time,16300,Living with family,South West,2019-12-14
+C01824,34,Part-time,41300,Renting,East Midlands,2025-06-13
+C01825,70,Retired,13300,Renting,East Midlands,2019-07-22
+C01826,40,Full-time,49900,Mortgage,Wales,2022-07-30
+C01827,32,Self-employed,30500,Mortgage,South West,2021-01-20
+C01828,31,Full-time,15100,Living with family,Wales,2024-11-08
+C01829,56,Full-time,32800,Renting,East of England,2017-11-08
+C01830,26,Full-time,57300,Mortgage,South West,2019-12-15
+C01831,66,Full-time,27200,Mortgage,West Midlands,2025-04-04
+C01832,60,Part-time,17800,Renting,West Midlands,2024-06-27
+C01833,22,Full-time,24000,Renting,South West,2019-06-04
+C01834,21,Full-time,30300,Renting,East of England,2023-05-16
+C01835,47,Full-time,31700,Renting,Northern Ireland,2021-05-05
+C01836,37,Self-employed,23200,Living with family,East Midlands,2019-08-20
+C01837,55,Full-time,20300,Owner,Northern Ireland,2022-09-10
+C01838,51,Full-time,22500,Renting,East of England,2023-03-20
+C01839,50,Full-time,50200,Mortgage,Yorkshire and the Humber,2023-08-18
+C01840,25,Student,9000,Renting,East Midlands,2017-08-24
+C01841,51,Retired,9000,Owner,West Midlands,2025-01-23
+C01842,57,Full-time,35400,Renting,Yorkshire and the Humber,2018-07-01
+C01843,34,Part-time,11500,Mortgage,Scotland,2019-08-11
+C01844,72,Retired,20500,Mortgage,Scotland,2017-01-28
+C01845,24,Self-employed,27400,Living with family,South East,2023-11-20
+C01846,54,Full-time,22400,Living with family,South West,2019-01-05
+C01847,22,Part-time,18500,Owner,Scotland,2021-07-11
+C01848,65,Unemployed,9000,Renting,East Midlands,2018-07-22
+C01849,32,Full-time,21200,Renting,South East,2022-08-09
+C01850,32,Full-time,21700,Renting,East Midlands,2017-12-01
+C01851,49,Self-employed,31600,Renting,London,2023-04-01
+C01852,64,Full-time,31700,Mortgage,Scotland,2017-04-24
+C01853,57,Full-time,38200,Renting,South East,2020-11-15
+C01854,64,Unemployed,9300,Living with family,South West,2024-12-03
+C01855,53,Full-time,14400,Living with family,West Midlands,2018-05-08
+C01856,39,Full-time,43800,Owner,North West,2018-02-13
+C01857,33,Part-time,19800,Mortgage,Wales,2018-04-22
+C01858,56,Full-time,24700,Living with family,East of England,2022-07-04
+C01859,71,Full-time,9000,Living with family,Northern Ireland,2024-05-25
+C01860,69,Retired,9800,Renting,North East,2020-08-05
+C01861,57,Part-time,19400,Renting,West Midlands,2019-04-04
+C01862,41,Full-time,41300,Renting,Yorkshire and the Humber,2021-07-14
+C01863,45,Full-time,35000,Mortgage,Wales,2020-03-22
+C01864,65,Full-time,42500,Owner,Northern Ireland,2023-08-04
+C01865,57,Full-time,47100,Renting,West Midlands,2017-07-13
+C01866,45,Full-time,45600,Owner,Wales,2021-02-27
+C01867,65,Full-time,20700,Mortgage,Northern Ireland,2019-06-27
+C01868,41,Full-time,23200,Renting,London,2017-03-05
+C01869,45,Full-time,46300,Renting,South West,2017-07-03
+C01870,30,Part-time,21100,Living with family,Scotland,2024-08-18
+C01871,66,Retired,21000,Renting,West Midlands,2025-04-06
+C01872,47,Self-employed,27800,Mortgage,North West,2019-02-16
+C01873,37,Part-time,21900,Renting,South West,2022-01-14
+C01874,63,Self-employed,15000,Owner,West Midlands,2025-04-20
+C01875,64,Self-employed,38300,Mortgage,West Midlands,2023-05-25
+C01876,27,Self-employed,15300,Mortgage,North East,2017-12-21
+C01877,52,Full-time,31500,Mortgage,East of England,2018-04-02
+C01878,23,Retired,9000,Renting,Yorkshire and the Humber,2019-09-18
+C01879,60,Full-time,43100,Renting,North East,2024-06-08
+C01880,70,Student,19800,Owner,South West,2017-02-28
+C01881,42,Retired,14700,Mortgage,London,2024-03-23
+C01882,46,Full-time,62300,Mortgage,East of England,2024-01-14
+C01883,42,Part-time,12900,Owner,Scotland,2019-10-04
+C01884,54,Full-time,17400,Mortgage,Wales,2018-04-02
+C01885,25,Full-time,33200,Owner,East Midlands,2020-08-10
+C01886,23,Full-time,20800,Mortgage,London,2023-04-24
+C01887,45,Self-employed,21200,Renting,North East,2023-04-28
+C01888,25,Full-time,50000,Renting,West Midlands,2021-05-01
+C01889,64,Part-time,15900,Renting,West Midlands,2023-11-15
+C01890,43,Student,11400,Living with family,North East,2022-02-04
+C01891,44,Full-time,16800,Living with family,West Midlands,2021-05-11
+C01892,31,Full-time,18600,Renting,East of England,2023-01-27
+C01893,46,Full-time,35100,Mortgage,North West,2021-09-08
+C01894,67,Full-time,59400,Mortgage,Yorkshire and the Humber,2024-06-18
+C01895,29,Self-employed,23200,Mortgage,Northern Ireland,2019-03-09
+C01896,63,Self-employed,25500,Renting,East Midlands,2021-07-31
+C01897,62,Full-time,26500,Renting,West Midlands,2022-01-27
+C01898,70,Retired,17100,Mortgage,Wales,2018-10-04
+C01899,45,Unemployed,9000,Owner,Yorkshire and the Humber,2019-04-26
+C01900,57,Part-time,9300,Renting,Wales,2018-10-01
+C01901,46,Part-time,24400,Mortgage,Northern Ireland,2019-10-04
+C01902,29,Self-employed,30200,Renting,Northern Ireland,2022-12-14
+C01903,61,Retired,35200,Owner,London,2017-02-05
+C01904,42,Retired,14200,Mortgage,East Midlands,2017-09-28
+C01905,60,Unemployed,11300,Mortgage,South West,2024-11-21
+C01906,39,Full-time,40900,Living with family,Yorkshire and the Humber,2018-10-31
+C01907,28,Full-time,34600,Renting,Northern Ireland,2022-04-08
+C01908,38,Self-employed,36000,Mortgage,London,2025-06-23
+C01909,29,Retired,17900,Renting,Northern Ireland,2023-07-29
+C01910,44,Unemployed,9000,Living with family,Wales,2022-07-08
+C01911,57,Full-time,27100,Mortgage,South West,2018-12-27
+C01912,60,Full-time,28100,Living with family,East of England,2024-07-02
+C01913,61,Full-time,13800,Renting,Scotland,2017-03-07
+C01914,58,Full-time,22300,Renting,North West,2017-04-07
+C01915,41,Unemployed,9000,Mortgage,Yorkshire and the Humber,2022-01-13
+C01916,42,Full-time,69200,Mortgage,East Midlands,2017-11-25
+C01917,56,Full-time,25600,Mortgage,London,2021-05-10
+C01918,65,Self-employed,39000,Renting,Yorkshire and the Humber,2021-10-05
+C01919,66,Full-time,33600,Mortgage,Wales,2022-01-17
+C01920,26,Self-employed,24400,Owner,East of England,2023-06-01
+C01921,70,Full-time,40900,Living with family,South West,2017-10-16
+C01922,58,Part-time,31700,Renting,South East,2024-06-16
+C01923,60,Full-time,37700,Renting,South West,2017-11-29
+C01924,26,Self-employed,17800,Renting,London,2019-05-12
+C01925,66,Full-time,23100,Mortgage,Northern Ireland,2019-03-20
+C01926,52,Part-time,13200,Renting,North West,2017-09-08
+C01927,32,Full-time,33300,Owner,East of England,2017-11-07
+C01928,32,Retired,24000,Mortgage,West Midlands,2023-08-24
+C01929,59,Full-time,35600,Mortgage,Northern Ireland,2020-11-13
+C01930,36,Full-time,14200,Owner,North West,2017-09-15
+C01931,43,Unemployed,9000,Living with family,London,2022-01-01
+C01932,68,Self-employed,16800,Living with family,Wales,2024-10-30
+C01933,59,Self-employed,19700,Renting,East Midlands,2022-01-21
+C01934,68,Retired,16100,Mortgage,Northern Ireland,2023-02-15
+C01935,33,Full-time,13600,Mortgage,East Midlands,2022-03-06
+C01936,71,Retired,36700,Living with family,South West,2022-01-27
+C01937,30,Self-employed,15300,Owner,London,2021-02-06
+C01938,48,Self-employed,36100,Renting,East of England,2019-01-24
+C01939,27,Full-time,30100,Mortgage,Yorkshire and the Humber,2022-07-31
+C01940,31,Full-time,67600,Mortgage,Scotland,2022-06-16
+C01941,67,Full-time,22100,Mortgage,London,2024-06-20
+C01942,43,Student,9000,Mortgage,South West,2020-03-31
+C01943,36,Full-time,30800,Mortgage,Wales,2020-06-15
+C01944,31,Full-time,21100,Renting,South West,2023-09-20
+C01945,54,Full-time,76200,Renting,Scotland,2021-02-22
+C01946,51,Full-time,28900,Mortgage,Northern Ireland,2020-08-29
+C01947,35,Unemployed,18100,Living with family,West Midlands,2022-05-05
+C01948,56,Full-time,65800,Living with family,Wales,2020-08-11
+C01949,57,Student,9000,Mortgage,North West,2019-10-18
+C01950,57,Full-time,14500,Owner,South West,2025-05-31
+C01951,60,Full-time,32300,Living with family,West Midlands,2025-03-01
+C01952,25,Full-time,86500,Mortgage,East Midlands,2018-08-10
+C01953,70,Full-time,18200,Mortgage,North West,2023-12-18
+C01954,56,Full-time,24000,Living with family,North East,2023-10-14
+C01955,33,Retired,20300,Renting,East of England,2025-04-01
+C01956,54,Self-employed,13900,Mortgage,West Midlands,2017-02-14
+C01957,37,Full-time,37600,Mortgage,North West,2018-08-28
+C01958,61,Full-time,19300,Mortgage,North West,2020-01-26
+C01959,38,Full-time,34800,Renting,London,2020-08-15
+C01960,28,Full-time,24000,Owner,Yorkshire and the Humber,2025-01-30
+C01961,56,Full-time,28800,Owner,London,2023-11-17
+C01962,62,Full-time,34900,Living with family,Northern Ireland,2017-08-17
+C01963,66,Self-employed,29900,Owner,North East,2018-02-23
+C01964,31,Unemployed,9000,Living with family,South East,2020-10-17
+C01965,47,Full-time,17800,Owner,Wales,2021-09-02
+C01966,71,Full-time,48100,Owner,East of England,2019-12-05
+C01967,36,Full-time,44600,Mortgage,East of England,2017-06-22
+C01968,69,Full-time,31000,Renting,Yorkshire and the Humber,2024-07-08
+C01969,22,Full-time,41200,Owner,Scotland,2019-03-31
+C01970,23,Full-time,33100,Renting,East Midlands,2023-07-11
+C01971,53,Unemployed,9000,Renting,Northern Ireland,2024-01-15
+C01972,60,Full-time,33900,Owner,Scotland,2019-04-06
+C01973,37,Full-time,25900,Owner,North West,2020-03-14
+C01974,22,Full-time,40300,Owner,South East,2021-05-07
+C01975,68,Unemployed,9000,Renting,Northern Ireland,2020-05-08
+C01976,64,Full-time,34400,Mortgage,Wales,2024-04-07
+C01977,35,Part-time,27700,Mortgage,London,2020-06-23
+C01978,34,Retired,26400,Living with family,Northern Ireland,2021-05-11
+C01979,41,Full-time,22000,Living with family,North East,2022-05-21
+C01980,59,Full-time,18700,Living with family,Scotland,2017-05-08
+C01981,24,Retired,14600,Renting,South East,2018-10-16
+C01982,24,Full-time,41700,Mortgage,London,2024-05-01
+C01983,40,Self-employed,48200,Mortgage,South East,2019-04-19
+C01984,61,Self-employed,35800,Living with family,South West,2022-05-06
+C01985,21,Full-time,42600,Living with family,North East,2024-10-17
+C01986,38,Full-time,41900,Renting,East of England,2018-09-20
+C01987,25,Full-time,28100,Mortgage,Yorkshire and the Humber,2022-03-23
+C01988,32,Student,9900,Owner,Northern Ireland,2020-02-25
+C01989,39,Self-employed,22700,Renting,East of England,2019-02-10
+C01990,65,Full-time,10900,Mortgage,Northern Ireland,2019-08-07
+C01991,68,Full-time,23900,Mortgage,North East,2022-04-20
+C01992,31,Full-time,32500,Renting,South West,2021-07-26
+C01993,58,Full-time,29800,Mortgage,North West,2024-07-18
+C01994,64,Full-time,25600,Renting,East Midlands,2018-07-18
+C01995,43,Part-time,17100,Renting,East Midlands,2017-06-25
+C01996,53,Unemployed,9000,Renting,South West,2023-06-08
+C01997,71,Full-time,36500,Mortgage,North East,2018-04-04
+C01998,55,Full-time,22200,Renting,North West,2020-10-03
+C01999,28,Full-time,46900,Living with family,Wales,2022-11-13
+C02000,46,Full-time,25500,Renting,East of England,2018-03-12
+C02001,61,Part-time,9000,Renting,London,2025-01-12
+C02002,71,Student,14700,Living with family,West Midlands,2024-10-17
+C02003,36,Self-employed,25600,Renting,London,2019-02-22
+C02004,22,Full-time,21600,Renting,South East,2017-10-20
+C02005,37,Full-time,34800,Mortgage,Yorkshire and the Humber,2020-05-29
+C02006,60,Part-time,17800,Owner,London,2022-07-06
+C02007,52,Full-time,48700,Renting,Yorkshire and the Humber,2018-02-06
+C02008,65,Part-time,23200,Mortgage,South East,2018-01-13
+C02009,36,Self-employed,27000,Mortgage,London,2022-04-07
+C02010,41,Full-time,21400,Owner,Scotland,2018-06-10
+C02011,64,Self-employed,56800,Mortgage,West Midlands,2022-03-13
+C02012,65,Part-time,30700,Renting,Scotland,2019-11-04
+C02013,28,Self-employed,28900,Mortgage,London,2018-10-29
+C02014,39,Part-time,15500,Living with family,East of England,2017-11-11
+C02015,51,Full-time,21400,Renting,East of England,2022-07-14
+C02016,66,Full-time,33800,Mortgage,Yorkshire and the Humber,2024-11-02
+C02017,22,Self-employed,50400,Renting,North West,2021-09-11
+C02018,23,Full-time,33500,Owner,Wales,2019-12-13
+C02019,43,Full-time,31200,Living with family,South East,2018-07-18
+C02020,22,Full-time,36500,Mortgage,East Midlands,2023-02-15
+C02021,56,Full-time,20500,Renting,East of England,2019-08-10
+C02022,30,Full-time,42400,Mortgage,London,2022-09-21
+C02023,28,Full-time,21100,Mortgage,East Midlands,2018-07-16
+C02024,36,Retired,24800,Mortgage,East of England,2022-05-15
+C02025,27,Full-time,34600,Renting,South West,2017-10-18
+C02026,63,Full-time,32700,Owner,South East,2022-10-04
+C02027,57,Full-time,36600,Renting,West Midlands,2019-07-13
+C02028,47,Full-time,20600,Renting,East of England,2017-04-24
+C02029,63,Self-employed,26000,Renting,Northern Ireland,2019-07-10
+C02030,29,Full-time,62900,Mortgage,Wales,2025-06-22
+C02031,31,Full-time,32000,Owner,London,2023-09-23
+C02032,47,Full-time,14500,Mortgage,West Midlands,2021-05-30
+C02033,50,Part-time,32900,Renting,East Midlands,2023-10-16
+C02034,40,Retired,17800,Renting,Scotland,2024-09-20
+C02035,65,Part-time,26400,Renting,North West,2018-07-17
+C02036,42,Full-time,30600,Mortgage,South East,2024-01-31
+C02037,37,Part-time,20400,Living with family,East of England,2020-08-20
+C02038,57,Full-time,20900,Mortgage,Yorkshire and the Humber,2023-09-15
+C02039,63,Part-time,11200,Mortgage,North East,2023-02-02
+C02040,41,Full-time,29200,Owner,West Midlands,2025-02-08
+C02041,61,Full-time,38100,Mortgage,North West,2024-04-06
+C02042,44,Full-time,30500,Renting,East Midlands,2023-01-11
+C02043,30,Full-time,25100,Mortgage,East of England,2017-09-30
+C02044,72,Unemployed,14200,Living with family,West Midlands,2023-07-19
+C02045,53,Part-time,21400,Mortgage,South West,2018-05-05
+C02046,32,Full-time,16200,Owner,Northern Ireland,2018-01-28
+C02047,64,Full-time,24900,Mortgage,Scotland,2023-10-09
+C02048,69,Full-time,40000,Owner,Scotland,2023-03-18
+C02049,41,Self-employed,25500,Owner,South East,2018-10-19
+C02050,57,Self-employed,30600,Renting,East of England,2019-06-25
+C02051,50,Part-time,23500,Renting,North West,2021-05-03
+C02052,34,Full-time,48800,Mortgage,Northern Ireland,2018-09-08
+C02053,45,Retired,24100,Renting,North East,2021-11-24
+C02054,42,Full-time,30900,Renting,East of England,2023-10-21
+C02055,44,Full-time,36700,Mortgage,East Midlands,2019-06-12
+C02056,43,Full-time,23600,Mortgage,North West,2023-09-26
+C02057,22,Self-employed,35600,Owner,London,2024-12-30
+C02058,45,Part-time,16700,Mortgage,Yorkshire and the Humber,2021-12-30
+C02059,26,Full-time,26400,Living with family,North West,2019-12-01
+C02060,31,Full-time,66900,Renting,London,2019-03-13
+C02061,45,Full-time,38700,Living with family,Scotland,2018-01-14
+C02062,65,Part-time,12400,Mortgage,West Midlands,2018-09-03
+C02063,30,Retired,13700,Renting,South East,2019-08-08
+C02064,60,Full-time,53900,Living with family,South West,2025-04-24
+C02065,39,Full-time,10800,Mortgage,South East,2024-12-28
+C02066,25,Self-employed,13600,Renting,North East,2022-03-10
+C02067,69,Full-time,18200,Mortgage,East Midlands,2017-02-05
+C02068,31,Self-employed,31300,Mortgage,Yorkshire and the Humber,2017-08-21
+C02069,29,Full-time,26500,Mortgage,East Midlands,2023-10-31
+C02070,57,Self-employed,29400,Renting,East of England,2025-01-01
+C02071,31,Part-time,23000,Mortgage,West Midlands,2017-01-03
+C02072,50,Full-time,30000,Renting,Yorkshire and the Humber,2025-02-22
+C02073,54,Full-time,39300,Renting,Northern Ireland,2023-06-24
+C02074,68,Full-time,41800,Living with family,Yorkshire and the Humber,2021-04-17
+C02075,40,Full-time,25900,Owner,Wales,2021-11-19
+C02076,69,Full-time,53600,Mortgage,South West,2019-09-29
+C02077,22,Unemployed,11800,Mortgage,North West,2024-12-29
+C02078,44,Retired,17700,Owner,Wales,2018-08-20
+C02079,27,Full-time,16300,Mortgage,Yorkshire and the Humber,2024-04-30
+C02080,25,Part-time,14800,Mortgage,South East,2022-05-18
+C02081,43,Full-time,23000,Owner,South West,2018-02-19
+C02082,68,Self-employed,19700,Owner,East Midlands,2021-07-11
+C02083,72,Part-time,15600,Mortgage,Scotland,2022-10-19
+C02084,28,Retired,26500,Mortgage,North East,2024-06-22
+C02085,67,Self-employed,19600,Renting,West Midlands,2024-02-15
+C02086,30,Full-time,26700,Owner,London,2020-05-25
+C02087,29,Full-time,34000,Renting,Yorkshire and the Humber,2018-09-14
+C02088,56,Part-time,24700,Living with family,Wales,2018-11-10
+C02089,52,Full-time,62100,Mortgage,East Midlands,2025-03-01
+C02090,51,Student,9000,Living with family,East Midlands,2025-04-28
+C02091,61,Part-time,19800,Renting,North East,2023-08-13
+C02092,64,Full-time,62500,Mortgage,Yorkshire and the Humber,2017-04-02
+C02093,51,Full-time,50400,Living with family,London,2021-07-16
+C02094,58,Full-time,21800,Renting,North West,2019-10-16
+C02095,30,Unemployed,10500,Mortgage,Yorkshire and the Humber,2021-06-26
+C02096,57,Full-time,25300,Owner,London,2020-07-09
+C02097,48,Full-time,28300,Living with family,East Midlands,2020-09-29
+C02098,28,Full-time,53600,Mortgage,East of England,2021-10-28
+C02099,39,Full-time,44200,Renting,Yorkshire and the Humber,2023-08-28
+C02100,26,Full-time,19300,Living with family,Wales,2024-10-27
+C02101,30,Student,9000,Renting,Wales,2021-01-03
+C02102,57,Full-time,21300,Owner,South East,2023-07-16
+C02103,23,Part-time,25300,Owner,North West,2021-05-20
+C02104,27,Full-time,11600,Owner,West Midlands,2023-11-15
+C02105,29,Full-time,34600,Renting,North East,2024-11-06
+C02106,27,Full-time,23000,Mortgage,Wales,2020-10-19
+C02107,31,Self-employed,45000,Mortgage,Wales,2020-04-17
+C02108,66,Retired,9000,Renting,Wales,2020-06-20
+C02109,41,Full-time,28000,Owner,Scotland,2017-08-29
+C02110,28,Full-time,39400,Mortgage,Scotland,2020-08-03
+C02111,36,Self-employed,29300,Renting,North East,2024-07-14
+C02112,67,Part-time,28500,Mortgage,East Midlands,2017-05-19
+C02113,31,Full-time,27300,Renting,Yorkshire and the Humber,2019-10-30
+C02114,32,Retired,9000,Renting,North West,2020-08-18
+C02115,29,Retired,35500,Renting,Scotland,2025-06-06
+C02116,65,Full-time,43600,Mortgage,North West,2018-01-17
+C02117,42,Full-time,45800,Renting,East of England,2020-02-13
+C02118,67,Full-time,26300,Renting,London,2020-10-13
+C02119,27,Full-time,51200,Mortgage,Wales,2020-09-23
+C02120,63,Retired,24100,Mortgage,Scotland,2022-12-06
+C02121,60,Unemployed,9000,Renting,North West,2017-06-11
+C02122,67,Part-time,17700,Owner,Wales,2023-08-11
+C02123,71,Full-time,48000,Mortgage,Scotland,2023-10-30
+C02124,35,Unemployed,10800,Mortgage,London,2024-04-24
+C02125,35,Part-time,20600,Owner,London,2019-07-28
+C02126,35,Student,9000,Mortgage,West Midlands,2017-11-08
+C02127,55,Retired,19800,Mortgage,Wales,2025-03-21
+C02128,71,Full-time,33600,Living with family,North East,2019-05-25
+C02129,63,Part-time,31800,Renting,North East,2018-12-27
+C02130,62,Full-time,36200,Renting,London,2022-05-20
+C02131,27,Full-time,40200,Renting,West Midlands,2024-07-14
+C02132,47,Full-time,25100,Mortgage,West Midlands,2020-03-28
+C02133,55,Self-employed,34800,Owner,London,2018-05-13
+C02134,36,Full-time,73600,Mortgage,South East,2019-01-04
+C02135,69,Full-time,46400,Owner,Scotland,2024-06-29
+C02136,38,Self-employed,27400,Owner,North East,2019-02-15
+C02137,37,Self-employed,71500,Living with family,South East,2017-12-20
+C02138,31,Full-time,32600,Living with family,East Midlands,2024-01-31
+C02139,22,Full-time,21800,Owner,Yorkshire and the Humber,2022-09-30
+C02140,34,Full-time,37100,Renting,South East,2024-10-27
+C02141,68,Full-time,124600,Mortgage,Yorkshire and the Humber,2022-02-19
+C02142,41,Part-time,17900,Mortgage,East Midlands,2024-06-15
+C02143,62,Full-time,23800,Owner,Scotland,2018-01-29
+C02144,54,Part-time,13200,Mortgage,Northern Ireland,2023-03-10
+C02145,69,Full-time,34200,Renting,East of England,2020-07-22
+C02146,40,Full-time,29200,Owner,Wales,2020-05-14
+C02147,29,Self-employed,10000,Living with family,East Midlands,2022-12-15
+C02148,25,Full-time,42300,Owner,East Midlands,2020-03-13
+C02149,32,Self-employed,52900,Mortgage,West Midlands,2018-01-25
+C02150,70,Full-time,44700,Mortgage,East of England,2017-11-19
+C02151,24,Full-time,55700,Renting,Northern Ireland,2017-11-23
+C02152,56,Unemployed,14500,Living with family,West Midlands,2024-05-18
+C02153,27,Unemployed,13500,Renting,Northern Ireland,2020-01-08
+C02154,24,Full-time,28600,Owner,East of England,2023-04-18
+C02155,26,Full-time,36900,Renting,East of England,2022-04-11
+C02156,67,Self-employed,55000,Living with family,Wales,2017-01-22
+C02157,54,Retired,23200,Renting,North East,2022-07-11
+C02158,36,Full-time,15900,Mortgage,West Midlands,2022-12-02
+C02159,43,Full-time,57700,Renting,East of England,2020-01-09
+C02160,60,Retired,11300,Renting,London,2022-08-01
+C02161,28,Full-time,22500,Owner,Wales,2019-01-26
+C02162,58,Full-time,36100,Owner,Northern Ireland,2019-10-21
+C02163,23,Self-employed,36500,Mortgage,Scotland,2018-04-07
+C02164,21,Part-time,49900,Owner,East Midlands,2018-03-15
+C02165,34,Full-time,14300,Owner,East Midlands,2021-02-19
+C02166,47,Full-time,31600,Renting,South West,2024-02-15
+C02167,34,Full-time,15100,Living with family,North West,2019-09-22
+C02168,52,Unemployed,9000,Mortgage,London,2018-10-12
+C02169,71,Retired,9900,Mortgage,South East,2021-08-21
+C02170,39,Full-time,23000,Owner,South East,2022-12-10
+C02171,58,Full-time,25500,Mortgage,North West,2020-02-03
+C02172,45,Full-time,30200,Owner,Wales,2019-08-19
+C02173,52,Full-time,35200,Mortgage,North East,2021-02-27
+C02174,37,Self-employed,18500,Renting,Yorkshire and the Humber,2025-05-16
+C02175,22,Full-time,46800,Mortgage,North East,2024-06-30
+C02176,60,Part-time,12100,Renting,East Midlands,2023-05-16
+C02177,21,Full-time,12600,Renting,West Midlands,2021-10-07
+C02178,65,Self-employed,37100,Renting,Scotland,2023-10-01
+C02179,57,Full-time,24200,Living with family,London,2020-08-23
+C02180,42,Full-time,47500,Mortgage,North East,2021-10-31
+C02181,22,Self-employed,21000,Living with family,South East,2017-10-25
+C02182,64,Student,10600,Mortgage,East of England,2019-05-29
+C02183,44,Full-time,84400,Living with family,East Midlands,2018-01-18
+C02184,36,Part-time,12200,Renting,Wales,2025-05-16
+C02185,69,Full-time,30200,Owner,Northern Ireland,2025-06-30
+C02186,67,Full-time,21400,Mortgage,North East,2017-12-30
+C02187,58,Full-time,48200,Owner,South East,2025-04-15
+C02188,61,Part-time,21800,Renting,Northern Ireland,2019-08-18
+C02189,23,Self-employed,23000,Owner,London,2022-03-03
+C02190,63,Full-time,34100,Renting,East of England,2025-02-13
+C02191,44,Part-time,28300,Renting,Northern Ireland,2018-09-23
+C02192,25,Retired,12200,Owner,North East,2017-05-24
+C02193,32,Self-employed,40200,Owner,Yorkshire and the Humber,2018-03-21
+C02194,35,Self-employed,12600,Renting,North East,2024-08-05
+C02195,58,Unemployed,11000,Living with family,Wales,2022-12-23
+C02196,57,Full-time,29600,Renting,West Midlands,2021-12-29
+C02197,41,Full-time,13500,Renting,East of England,2017-03-24
+C02198,46,Full-time,45900,Owner,South East,2023-07-10
+C02199,71,Self-employed,46300,Renting,North East,2018-04-09
+C02200,51,Full-time,46300,Renting,North East,2017-08-05
+C02201,32,Full-time,24500,Living with family,Scotland,2022-09-14
+C02202,55,Retired,11900,Mortgage,South East,2023-01-11
+C02203,37,Full-time,38600,Owner,East of England,2022-07-03
+C02204,29,Self-employed,17100,Mortgage,North West,2024-01-04
+C02205,25,Full-time,34700,Renting,South West,2022-03-03
+C02206,64,Full-time,78700,Renting,London,2024-09-30
+C02207,72,Self-employed,51900,Owner,East of England,2024-09-18
+C02208,51,Student,9800,Renting,Scotland,2025-05-24
+C02209,22,Self-employed,53700,Renting,Wales,2022-08-27
+C02210,39,Self-employed,25300,Renting,Wales,2023-09-26
+C02211,57,Full-time,22000,Renting,South West,2018-09-09
+C02212,69,Full-time,34200,Mortgage,North East,2017-06-15
+C02213,48,Full-time,92700,Mortgage,East Midlands,2024-02-21
+C02214,26,Full-time,31800,Mortgage,South East,2023-04-26
+C02215,36,Full-time,49600,Living with family,Wales,2021-02-22
+C02216,24,Full-time,28000,Renting,North West,2024-01-05
+C02217,24,Full-time,18700,Renting,Scotland,2022-02-28
+C02218,43,Self-employed,46300,Owner,London,2020-01-02
+C02219,28,Retired,12400,Living with family,Northern Ireland,2022-12-08
+C02220,21,Full-time,39600,Mortgage,North East,2019-10-17
+C02221,33,Full-time,47700,Owner,East of England,2020-01-02
+C02222,30,Self-employed,19500,Renting,South West,2025-02-21
+C02223,54,Part-time,30200,Mortgage,London,2018-10-12
+C02224,36,Retired,23400,Renting,Yorkshire and the Humber,2022-12-05
+C02225,34,Full-time,49900,Mortgage,Yorkshire and the Humber,2017-06-17
+C02226,39,Unemployed,9000,Living with family,West Midlands,2021-03-11
+C02227,23,Full-time,68900,Mortgage,Wales,2023-02-05
+C02228,32,Full-time,26400,Mortgage,North East,2020-04-05
+C02229,57,Student,12300,Owner,Northern Ireland,2019-07-15
+C02230,27,Full-time,33800,Owner,East Midlands,2020-02-03
+C02231,67,Student,9000,Owner,East Midlands,2024-09-20
+C02232,23,Full-time,25300,Mortgage,East of England,2020-12-25
+C02233,54,Full-time,19000,Mortgage,South West,2019-06-28
+C02234,72,Full-time,14200,Renting,South East,2025-02-02
+C02235,55,Full-time,30800,Renting,London,2019-07-14
+C02236,47,Retired,42700,Mortgage,Yorkshire and the Humber,2020-09-03
+C02237,27,Full-time,31000,Renting,London,2022-11-19
+C02238,21,Unemployed,13800,Mortgage,South East,2021-08-27
+C02239,56,Full-time,83600,Mortgage,East Midlands,2021-03-26
+C02240,51,Part-time,18500,Renting,South East,2023-09-08
+C02241,67,Unemployed,9700,Renting,South West,2020-11-17
+C02242,24,Full-time,47100,Renting,Scotland,2024-03-03
+C02243,39,Full-time,25200,Renting,London,2020-11-05
+C02244,58,Full-time,41400,Mortgage,North East,2023-10-02
+C02245,30,Full-time,29300,Mortgage,West Midlands,2018-01-13
+C02246,23,Self-employed,45800,Mortgage,Northern Ireland,2021-07-27
+C02247,23,Retired,29300,Mortgage,Yorkshire and the Humber,2022-07-10
+C02248,48,Full-time,36700,Owner,London,2017-03-15
+C02249,33,Retired,15600,Renting,Yorkshire and the Humber,2017-04-22
+C02250,30,Self-employed,40900,Mortgage,Yorkshire and the Humber,2017-08-02
+C02251,53,Part-time,17600,Renting,Yorkshire and the Humber,2022-06-11
+C02252,69,Part-time,42200,Living with family,West Midlands,2019-12-17
+C02253,68,Student,9000,Renting,North West,2022-12-02
+C02254,70,Full-time,23000,Renting,Northern Ireland,2023-03-04
+C02255,54,Full-time,19600,Mortgage,South East,2025-02-12
+C02256,24,Full-time,22400,Owner,North East,2017-07-14
+C02257,44,Student,9900,Mortgage,South West,2023-06-10
+C02258,22,Self-employed,29500,Renting,Scotland,2021-07-09
+C02259,66,Part-time,33500,Renting,Wales,2021-03-20
+C02260,39,Retired,29300,Renting,Wales,2024-07-31
+C02261,69,Student,9000,Mortgage,East Midlands,2023-01-02
+C02262,58,Full-time,49300,Mortgage,West Midlands,2018-02-26
+C02263,22,Self-employed,62100,Renting,South West,2019-03-08
+C02264,33,Full-time,11700,Renting,Yorkshire and the Humber,2021-10-27
+C02265,57,Part-time,32900,Renting,North West,2023-04-05
+C02266,30,Full-time,25900,Mortgage,East of England,2025-02-15
+C02267,54,Part-time,12500,Living with family,East of England,2024-04-17
+C02268,54,Full-time,22000,Renting,Yorkshire and the Humber,2023-11-04
+C02269,42,Full-time,92100,Mortgage,North East,2021-01-09
+C02270,64,Full-time,35600,Renting,Yorkshire and the Humber,2023-06-05
+C02271,43,Full-time,15000,Mortgage,Wales,2024-07-15
+C02272,30,Self-employed,43800,Mortgage,South East,2025-06-01
+C02273,37,Retired,26600,Owner,West Midlands,2023-08-04
+C02274,53,Full-time,42100,Renting,London,2017-01-05
+C02275,63,Retired,17100,Living with family,London,2017-09-14
+C02276,28,Retired,28000,Owner,East of England,2024-06-30
+C02277,60,Full-time,32800,Mortgage,Wales,2020-04-15
+C02278,59,Full-time,37600,Mortgage,Wales,2018-12-27
+C02279,54,Full-time,34800,Mortgage,London,2018-08-12
+C02280,67,Full-time,35900,Living with family,North West,2021-12-10
+C02281,59,Full-time,12400,Mortgage,Northern Ireland,2018-07-27
+C02282,46,Self-employed,28700,Owner,North East,2017-03-21
+C02283,72,Full-time,65500,Owner,London,2019-12-16
+C02284,46,Unemployed,9300,Living with family,East of England,2019-03-24
+C02285,50,Full-time,18700,Owner,Yorkshire and the Humber,2020-11-13
+C02286,27,Full-time,57400,Mortgage,Wales,2018-11-04
+C02287,27,Full-time,20400,Mortgage,East of England,2021-09-25
+C02288,53,Student,9000,Renting,Yorkshire and the Humber,2020-11-13
+C02289,28,Full-time,21300,Renting,West Midlands,2020-06-11
+C02290,58,Full-time,26400,Mortgage,London,2022-09-22
+C02291,27,Full-time,26000,Mortgage,West Midlands,2024-08-25
+C02292,27,Full-time,44700,Living with family,North West,2025-04-23
+C02293,63,Full-time,63300,Renting,North East,2023-08-10
+C02294,32,Full-time,18900,Living with family,Scotland,2018-12-04
+C02295,55,Full-time,40100,Renting,North East,2019-08-07
+C02296,36,Retired,25800,Renting,Yorkshire and the Humber,2020-07-28
+C02297,22,Full-time,34300,Renting,Northern Ireland,2022-07-12
+C02298,58,Full-time,37000,Living with family,North West,2018-05-03
+C02299,51,Self-employed,9200,Mortgage,North East,2021-07-18
+C02300,70,Self-employed,43000,Owner,South West,2024-05-22
+C02301,32,Full-time,21700,Owner,Wales,2021-05-31
+C02302,63,Full-time,49300,Mortgage,Wales,2018-03-06
+C02303,37,Full-time,14400,Mortgage,North West,2021-06-18
+C02304,69,Part-time,24800,Mortgage,North East,2023-10-31
+C02305,39,Self-employed,25800,Renting,North East,2019-10-25
+C02306,39,Part-time,12500,Renting,North East,2023-11-03
+C02307,56,Part-time,21800,Mortgage,North East,2023-02-14
+C02308,50,Student,10600,Living with family,North East,2019-08-22
+C02309,46,Full-time,29900,Living with family,London,2019-02-04
+C02310,60,Full-time,28000,Renting,Wales,2025-01-25
+C02311,63,Student,9200,Mortgage,Scotland,2018-09-07
+C02312,57,Unemployed,9000,Owner,East Midlands,2018-06-15
+C02313,54,Part-time,18300,Renting,East Midlands,2022-12-20
+C02314,64,Full-time,28200,Renting,East Midlands,2019-08-31
+C02315,24,Self-employed,74700,Renting,Yorkshire and the Humber,2025-06-22
+C02316,45,Self-employed,24400,Owner,South East,2024-07-19
+C02317,31,Full-time,35900,Mortgage,West Midlands,2021-03-15
+C02318,37,Full-time,32100,Mortgage,East Midlands,2018-07-29
+C02319,60,Full-time,41500,Owner,Northern Ireland,2022-12-22
+C02320,57,Retired,26700,Renting,East Midlands,2018-02-27
+C02321,46,Full-time,23300,Mortgage,South West,2022-06-03
+C02322,42,Full-time,48300,Renting,North East,2020-11-07
+C02323,59,Self-employed,27200,Living with family,South East,2022-08-29
+C02324,56,Self-employed,27900,Renting,West Midlands,2022-10-27
+C02325,45,Unemployed,9000,Mortgage,Wales,2022-06-21
+C02326,39,Retired,14300,Renting,Wales,2018-05-07
+C02327,53,Retired,41300,Owner,North East,2019-03-27
+C02328,66,Full-time,11600,Owner,East of England,2021-01-31
+C02329,46,Full-time,24200,Mortgage,East of England,2020-09-04
+C02330,27,Full-time,16000,Mortgage,North West,2021-09-15
+C02331,67,Retired,19100,Mortgage,London,2020-07-23
+C02332,22,Student,9000,Renting,South East,2024-03-20
+C02333,39,Student,9000,Renting,Northern Ireland,2018-05-15
+C02334,58,Full-time,35000,Renting,London,2022-05-12
+C02335,38,Full-time,20300,Renting,Yorkshire and the Humber,2020-11-27
+C02336,31,Unemployed,16600,Living with family,Yorkshire and the Humber,2021-10-20
+C02337,24,Student,18300,Mortgage,North West,2025-06-17
+C02338,55,Full-time,25700,Mortgage,North East,2020-10-15
+C02339,42,Student,14200,Renting,Scotland,2025-03-21
+C02340,48,Student,13000,Renting,West Midlands,2023-11-19
+C02341,32,Full-time,21000,Owner,Northern Ireland,2017-12-06
+C02342,48,Student,9000,Renting,Wales,2023-07-30
+C02343,35,Full-time,17500,Renting,East Midlands,2018-04-20
+C02344,41,Full-time,17400,Owner,Wales,2019-04-16
+C02345,61,Full-time,55300,Mortgage,North East,2020-03-10
+C02346,54,Part-time,14700,Renting,North West,2018-08-14
+C02347,65,Student,9000,Renting,Northern Ireland,2021-12-12
+C02348,39,Part-time,15000,Renting,East Midlands,2018-11-18
+C02349,39,Full-time,65400,Renting,Northern Ireland,2018-12-10
+C02350,55,Self-employed,41700,Renting,London,2024-03-27
+C02351,61,Full-time,18700,Owner,North East,2018-01-04
+C02352,36,Full-time,30700,Renting,London,2020-11-14
+C02353,55,Full-time,29600,Owner,South West,2022-02-11
+C02354,71,Full-time,25000,Mortgage,North East,2021-01-27
+C02355,61,Full-time,22200,Renting,East Midlands,2017-05-14
+C02356,30,Part-time,19300,Renting,Yorkshire and the Humber,2022-02-01
+C02357,63,Part-time,24900,Renting,Northern Ireland,2019-01-15
+C02358,49,Student,10700,Mortgage,East of England,2019-05-31
+C02359,49,Self-employed,26400,Renting,Scotland,2023-05-11
+C02360,34,Self-employed,75900,Renting,South East,2023-07-25
+C02361,61,Full-time,32500,Living with family,Wales,2020-08-24
+C02362,44,Self-employed,19400,Living with family,East Midlands,2019-04-13
+C02363,56,Unemployed,9000,Renting,Northern Ireland,2022-03-12
+C02364,68,Retired,9000,Mortgage,Scotland,2017-03-22
+C02365,42,Full-time,11400,Renting,Northern Ireland,2023-11-09
+C02366,67,Full-time,66700,Renting,North West,2023-07-13
+C02367,21,Full-time,19700,Living with family,North East,2022-04-04
+C02368,52,Self-employed,14600,Renting,Scotland,2018-07-21
+C02369,56,Unemployed,9000,Owner,South East,2024-07-28
+C02370,29,Self-employed,21200,Renting,East of England,2023-02-23
+C02371,32,Full-time,29600,Renting,North East,2022-03-23
+C02372,53,Full-time,33600,Mortgage,Northern Ireland,2025-04-19
+C02373,66,Retired,22700,Mortgage,Yorkshire and the Humber,2023-01-01
+C02374,24,Self-employed,22200,Owner,Scotland,2023-06-04
+C02375,41,Full-time,22300,Renting,London,2018-01-19
+C02376,70,Full-time,40600,Renting,Northern Ireland,2023-08-01
+C02377,43,Part-time,12600,Mortgage,North East,2025-03-30
+C02378,33,Full-time,31000,Owner,London,2021-06-18
+C02379,61,Full-time,22100,Owner,Northern Ireland,2024-09-14
+C02380,50,Full-time,38900,Owner,Wales,2025-05-14
+C02381,26,Full-time,28000,Living with family,South East,2017-06-21
+C02382,60,Self-employed,26700,Renting,North West,2022-12-08
+C02383,36,Full-time,44000,Owner,East of England,2023-06-01
+C02384,48,Full-time,15200,Renting,North East,2020-05-19
+C02385,27,Full-time,40500,Owner,North East,2017-04-04
+C02386,64,Full-time,39600,Renting,Wales,2023-06-20
+C02387,41,Student,9000,Owner,East of England,2023-08-20
+C02388,65,Retired,33500,Mortgage,Northern Ireland,2017-09-28
+C02389,68,Part-time,25100,Renting,East Midlands,2023-09-09
+C02390,29,Self-employed,44700,Renting,North West,2019-07-27
+C02391,28,Full-time,33700,Mortgage,East of England,2018-06-18
+C02392,22,Full-time,22800,Mortgage,Yorkshire and the Humber,2017-08-09
+C02393,28,Full-time,22100,Mortgage,South West,2017-09-05
+C02394,59,Part-time,15900,Owner,Scotland,2021-10-12
+C02395,22,Full-time,48000,Owner,West Midlands,2020-08-01
+C02396,31,Retired,27700,Mortgage,West Midlands,2024-12-19
+C02397,23,Full-time,14600,Living with family,North West,2021-07-20
+C02398,57,Unemployed,9200,Living with family,Scotland,2020-06-16
+C02399,25,Full-time,42400,Mortgage,Yorkshire and the Humber,2020-03-13
+C02400,32,Unemployed,9000,Owner,North West,2019-10-26
+C02401,48,Full-time,21500,Renting,Yorkshire and the Humber,2025-04-06
+C02402,56,Full-time,29400,Living with family,South West,2022-06-26
+C02403,48,Full-time,33300,Renting,East Midlands,2024-07-08
+C02404,49,Full-time,53400,Owner,Northern Ireland,2020-11-04
+C02405,24,Full-time,29500,Mortgage,East Midlands,2019-07-28
+C02406,26,Student,13100,Living with family,North West,2020-02-03
+C02407,40,Full-time,28400,Mortgage,Scotland,2017-03-13
+C02408,48,Full-time,32600,Mortgage,Northern Ireland,2021-10-11
+C02409,48,Part-time,18500,Renting,East of England,2020-09-29
+C02410,63,Self-employed,53400,Owner,West Midlands,2021-12-06
+C02411,48,Retired,17600,Mortgage,North East,2017-09-20
+C02412,36,Retired,24900,Owner,Yorkshire and the Humber,2019-12-26
+C02413,47,Full-time,24900,Renting,South East,2025-06-20
+C02414,71,Full-time,28600,Mortgage,London,2019-10-31
+C02415,22,Self-employed,24400,Renting,South East,2023-03-12
+C02416,66,Part-time,31500,Renting,London,2023-06-10
+C02417,41,Full-time,36800,Renting,Wales,2020-05-04
+C02418,59,Retired,32200,Renting,Wales,2022-07-12
+C02419,35,Part-time,10500,Renting,Yorkshire and the Humber,2021-08-26
+C02420,59,Part-time,14200,Mortgage,South West,2018-02-12
+C02421,34,Full-time,61100,Renting,East of England,2019-10-14
+C02422,32,Self-employed,29100,Renting,Wales,2022-10-13
+C02423,58,Part-time,38500,Living with family,London,2022-01-02
+C02424,25,Self-employed,45300,Mortgage,South West,2024-05-28
+C02425,22,Full-time,16300,Living with family,South East,2018-12-04
+C02426,26,Full-time,67400,Renting,Wales,2024-01-28
+C02427,61,Full-time,116000,Owner,Wales,2021-02-21
+C02428,65,Self-employed,35500,Living with family,North West,2023-07-23
+C02429,30,Unemployed,9000,Owner,North East,2023-01-11
+C02430,61,Part-time,11500,Owner,North East,2017-10-17
+C02431,46,Unemployed,9000,Renting,East Midlands,2022-01-23
+C02432,54,Full-time,66900,Mortgage,East Midlands,2022-09-08
+C02433,49,Unemployed,9000,Owner,London,2023-01-22
+C02434,47,Full-time,30300,Renting,Yorkshire and the Humber,2019-02-13
+C02435,57,Full-time,33600,Renting,South West,2017-12-11
+C02436,53,Unemployed,10800,Renting,Wales,2023-09-24
+C02437,48,Part-time,18700,Renting,Wales,2023-06-28
+C02438,51,Part-time,12600,Mortgage,Scotland,2017-12-29
+C02439,48,Full-time,27700,Renting,South West,2019-10-14
+C02440,52,Full-time,33200,Mortgage,North West,2018-03-15
+C02441,58,Self-employed,63300,Mortgage,Wales,2020-04-14
+C02442,23,Retired,12100,Mortgage,Northern Ireland,2019-10-16
+C02443,37,Unemployed,9000,Mortgage,South East,2018-09-14
+C02444,49,Full-time,32700,Owner,Scotland,2020-12-27
+C02445,69,Full-time,35600,Renting,North East,2017-01-02
+C02446,57,Student,12500,Mortgage,North East,2024-10-24
+C02447,35,Part-time,26100,Mortgage,South West,2022-05-19
+C02448,69,Full-time,33700,Owner,South East,2017-09-17
+C02449,40,Full-time,17500,Living with family,South West,2024-03-06
+C02450,34,Self-employed,21100,Renting,East Midlands,2017-01-02
+C02451,32,Student,9000,Renting,Yorkshire and the Humber,2018-01-22
+C02452,42,Self-employed,45500,Mortgage,South East,2023-11-30
+C02453,48,Full-time,33800,Owner,Northern Ireland,2025-06-22
+C02454,51,Unemployed,9000,Renting,North East,2023-06-06
+C02455,61,Full-time,43700,Owner,North West,2021-06-30
+C02456,56,Full-time,22600,Mortgage,East of England,2018-03-05
+C02457,41,Part-time,44200,Living with family,Yorkshire and the Humber,2023-02-15
+C02458,60,Part-time,54100,Renting,Yorkshire and the Humber,2023-07-11
+C02459,65,Part-time,9600,Mortgage,Northern Ireland,2020-07-03
+C02460,26,Full-time,22200,Renting,London,2019-01-10
+C02461,64,Self-employed,30000,Renting,Scotland,2019-07-20
+C02462,55,Self-employed,33300,Mortgage,Yorkshire and the Humber,2019-10-16
+C02463,66,Part-time,9000,Mortgage,London,2023-09-22
+C02464,45,Full-time,36600,Owner,Scotland,2022-12-13
+C02465,37,Full-time,24000,Mortgage,Northern Ireland,2020-01-28
+C02466,56,Part-time,17000,Mortgage,West Midlands,2021-11-21
+C02467,31,Full-time,42900,Mortgage,North West,2021-01-31
+C02468,69,Full-time,31900,Mortgage,East Midlands,2020-06-17
+C02469,35,Full-time,31400,Mortgage,East Midlands,2019-09-21
+C02470,37,Self-employed,43300,Mortgage,West Midlands,2024-11-09
+C02471,24,Full-time,40100,Mortgage,London,2017-08-08
+C02472,65,Unemployed,9000,Owner,West Midlands,2018-09-16
+C02473,32,Student,13900,Living with family,Wales,2024-10-13
+C02474,51,Full-time,20500,Owner,South East,2017-04-24
+C02475,26,Full-time,37100,Mortgage,West Midlands,2022-08-24
+C02476,55,Self-employed,32000,Renting,North West,2021-06-11
+C02477,66,Full-time,32800,Owner,Scotland,2023-06-25
+C02478,43,Full-time,47200,Living with family,West Midlands,2021-08-01
+C02479,31,Part-time,17400,Owner,London,2018-11-06
+C02480,34,Full-time,13000,Mortgage,Yorkshire and the Humber,2019-07-23
+C02481,43,Self-employed,32500,Mortgage,South West,2024-02-17
+C02482,44,Student,9000,Renting,North East,2019-08-11
+C02483,41,Retired,12100,Living with family,London,2017-07-13
+C02484,64,Unemployed,9000,Mortgage,East Midlands,2022-03-29
+C02485,68,Full-time,12200,Mortgage,Scotland,2023-01-10
+C02486,69,Self-employed,51400,Owner,Yorkshire and the Humber,2021-12-01
+C02487,69,Full-time,44300,Renting,North West,2018-11-13
+C02488,31,Full-time,58700,Mortgage,South East,2018-11-27
+C02489,51,Full-time,43500,Renting,London,2019-03-08
+C02490,45,Part-time,24900,Renting,South West,2022-08-23
+C02491,38,Part-time,43800,Mortgage,Yorkshire and the Humber,2025-01-08
+C02492,49,Full-time,46400,Owner,West Midlands,2019-11-07
+C02493,63,Student,9000,Renting,North East,2019-05-12
+C02494,44,Self-employed,29500,Mortgage,South East,2023-03-13
+C02495,21,Part-time,68200,Renting,East of England,2020-08-05
+C02496,62,Part-time,11300,Mortgage,West Midlands,2024-05-31
+C02497,55,Self-employed,53400,Mortgage,North East,2023-07-30
+C02498,53,Self-employed,34600,Living with family,Scotland,2022-05-26
+C02499,65,Full-time,30300,Mortgage,West Midlands,2018-07-18
+C02500,45,Full-time,23200,Mortgage,Wales,2023-03-31
